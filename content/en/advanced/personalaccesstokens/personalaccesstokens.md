@@ -53,10 +53,12 @@ After you create your token, you can use it to authenticate API calls through th
   Click the **Authorize** button (top right) and enter your Personal Access Token under the `x-pat` header to authenticate your requests.
 
     ![authorize_pat.png](/screenshots/authorize_pat.png ':size=500')
+
     ![loggedin_pat.png](/screenshots/loggedin_pat.png ':size=500')
 
 - **Explore API Endpoints:**  
   The Swagger UI lists all available API endpoints grouped by functionality. You can browse and read details about request parameters, response formats, and example calls. For example, this section contains API endpoints for Users:
+  
     ![swagger_user.png](/screenshots/swagger_user.png ':size=800')
 
 - **Test API Calls Directly:**  

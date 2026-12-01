@@ -23,8 +23,8 @@
                 "_sidebar.md": {
                     "glossary_hash": "9affbdadb21e8f9b35810e3efb366c0b3ec383c91b9e74bef7fea334656ae9ab",
                     "prompt_version": "1",
-                    "source_hash": "7de8043f04b908355e647dd2dc28c6113f585d7c0bb3daa7049872fc5a3c14de",
-                    "translation_hash": "2b90d2d5155028cb78a9e6a17c301b36812624f15eba05b62fc7d1cffd02caae"
+                    "source_hash": "b6e8212a1f4724d5590ba755c231eb98f0c98a62651a0eca0f89cb379a4bd666",
+                    "translation_hash": "d46e1cdfe793e4368ebd0b81ebe495d54d55d1ba6d92fda0e645e460883fc84a"
                 },
                 "advanced.md": {
                     "glossary_hash": "9affbdadb21e8f9b35810e3efb366c0b3ec383c91b9e74bef7fea334656ae9ab",
@@ -119,8 +119,8 @@
                 "advanced/personalaccesstokens/personalaccesstokens.md": {
                     "glossary_hash": "9affbdadb21e8f9b35810e3efb366c0b3ec383c91b9e74bef7fea334656ae9ab",
                     "prompt_version": "1",
-                    "source_hash": "f3a8d80f893f64b5e0a5d5543b68c5953e668da644fec2fbd0502c9f392da430",
-                    "translation_hash": "41dd843ea51e2a47a993047bda4397e097e47d8273f099bd7d87a4e148f3cd64"
+                    "source_hash": "4de15242fe8fc460a456fc686be2e7ea895ba542aff005d3ee75a584d49abf9a",
+                    "translation_hash": "781ecc42f955cd65f5d167ca7116afc2bafd764bce099533e07fa5a07e4243d4"
                 },
                 "advanced/proxmox/proxmox.md": {
                     "glossary_hash": "9affbdadb21e8f9b35810e3efb366c0b3ec383c91b9e74bef7fea334656ae9ab",
@@ -161,8 +161,8 @@
                 "company/configur/configuration.md": {
                     "glossary_hash": "9affbdadb21e8f9b35810e3efb366c0b3ec383c91b9e74bef7fea334656ae9ab",
                     "prompt_version": "1",
-                    "source_hash": "e888f836286f32d89dcba1bb369f6663857c34571f6c781247724cc28883ebd0",
-                    "translation_hash": "d493a9866b1a6ee26317d707ce9e663cb2ec1a9537bc2039153152b2880af4e5"
+                    "source_hash": "efa4fcb31132b88be9a1593350f7104c76d5b2cf43d5136b6a61f6a02dc08792",
+                    "translation_hash": "dd292b4965dbe9ee9e86cccdada56447a54f54feabb947a82b24a3be65e2cc3a"
                 },
                 "company/configur/oidc-login.md": {
                     "glossary_hash": "9affbdadb21e8f9b35810e3efb366c0b3ec383c91b9e74bef7fea334656ae9ab",
@@ -179,8 +179,8 @@
                 "company/customers/customers.md": {
                     "glossary_hash": "9affbdadb21e8f9b35810e3efb366c0b3ec383c91b9e74bef7fea334656ae9ab",
                     "prompt_version": "1",
-                    "source_hash": "93b1133a3c0404ef7b62fffa0f9af58f437c12a1a210ca9e9d52045248c309e5",
-                    "translation_hash": "0ade6ea771dc5c22af8700b85303f8ecec27fa2a2b463449c9760030e7799a14"
+                    "source_hash": "7073015b0ab0b7665b3e53336150688a623e53d484c0f68b82e5f83c25534c3a",
+                    "translation_hash": "6535ebac11c86a999c5d1683e2e979281e43ec0eb31e8ed12862a191e18fe872"
                 },
                 "company/domains/domains.md": {
                     "glossary_hash": "9affbdadb21e8f9b35810e3efb366c0b3ec383c91b9e74bef7fea334656ae9ab",
@@ -257,8 +257,8 @@
                 "devices/servers/servers.md": {
                     "glossary_hash": "9affbdadb21e8f9b35810e3efb366c0b3ec383c91b9e74bef7fea334656ae9ab",
                     "prompt_version": "1",
-                    "source_hash": "662954110f0d5c9fbdc601d8c8f08a2d3c9d9b723883d1ffdcc95b4dda6c9859",
-                    "translation_hash": "7d3023816b10d60f734948db120641638032831f0691b867d4f2b7bf7f741080"
+                    "source_hash": "028c8d5b0227dae21e839fc59ab35d9efb8551f3541a29a87e9eca8abf2a6abb",
+                    "translation_hash": "f9b4e5b2aa7d3f1987ff388744091b9c1ce8e4dd3385acfa3c9f2380780f33dc"
                 },
                 "devices/userdevices/userdevices.md": {
                     "glossary_hash": "9affbdadb21e8f9b35810e3efb366c0b3ec383c91b9e74bef7fea334656ae9ab",
@@ -305,14 +305,14 @@
                 "monitoring/monitoring.md": {
                     "glossary_hash": "9affbdadb21e8f9b35810e3efb366c0b3ec383c91b9e74bef7fea334656ae9ab",
                     "prompt_version": "1",
-                    "source_hash": "eba7247fa72724b5e859446f9709865441dcaea7a4cc0f209e4a75ba018de1f7",
-                    "translation_hash": "4fefd646990652123fe51df8bbcdd371fd89655adf4b87a5d693822fc126b471"
+                    "source_hash": "af38aa84b5fb2ceada35665727dda7a715042c051a66d46ac2279a24ef2f165f",
+                    "translation_hash": "45cdfac1cb8c9ccc4a8a682ef1913568cc7ff221f5f7eee38210fcafb4b0c26a"
                 },
                 "monitoring/postures.md": {
                     "glossary_hash": "9affbdadb21e8f9b35810e3efb366c0b3ec383c91b9e74bef7fea334656ae9ab",
                     "prompt_version": "1",
-                    "source_hash": "3561f7d754363d948ff155d580ff347ceb6272abc1a7f0cd52523bff7ba59b60",
-                    "translation_hash": "545e3ce225e842d2d6796ee1e326ff4113c6cd0e4371725a07122e4d81ff7fd5"
+                    "source_hash": "ec4f37783bc866ddbe1d4f0aef83ed116053f549a090c2719b65a1eeb6dcec4f",
+                    "translation_hash": "6883ba29bd31c787a558b3028d857f74c50e3282e17b2766e2cbf5a681122539"
                 },
                 "nativenetworks.md": {
                     "glossary_hash": "9affbdadb21e8f9b35810e3efb366c0b3ec383c91b9e74bef7fea334656ae9ab",
@@ -483,7 +483,7 @@
         }
     },
     "source": {
-        "commit": "3089e49f76640b2ae30fb28c91254599497d572c",
+        "commit": "b23b7e00ccd7d37cf681d9aeac26ba2b49175412",
         "path": "apps/docs",
         "repository": "JimberSoftware/jimberfw_signalserver"
     },

@@ -118,9 +118,9 @@ You get an overview of created assets, recent activity, and devices needing appr
 
 If no cloudcontroller is started, you get a warning that you need to start one to enable SASE connectivity:
 
-![warning_cloudcontroller.png](./screenshots/warning_cloudcontroller.png ':size=600')
+![warning_cloudcontroller.png](./screenshots/warning_cloudcontroller.png ':size=800')
 
-![start_networkcontroller.png](./screenshots/start_networkcontroller.png ':size=600')
+![start_networkcontroller.png](./screenshots/start_networkcontroller.png ':size=800')
 
 ### Edit Customer
 Customers can be edited by clicking on the edit icon ![](../../images/icons/icon_edit.png ':size=20') in their row.

@@ -43,7 +43,7 @@ OIDC provider can be edited by clicking on the edit icon ![](../../images/icons/
 
 An OIDC provider can be deleted by clicking on the delete icon ![](../../images/icons/icon_delete.png ':size=20') in its row:
 
-![delete_oidc_provider](./screenshots/delete_oidc_provider.png ':size=300')
+![delete_oidc_provider](./screenshots/delete_oidc_provider.png ':size=400')
 
 >[!Attention]
 >The OIDC provider will be removed without further notice.

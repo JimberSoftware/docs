@@ -1,11 +1,8 @@
 # ![](../images/menu/menu_monitoring.png ':size=25') Monitoring
 
->[!ATTENTION]
->Depending on the installed options, you can see a different menu, with more or less items.
+<!-- tabs:start -->
 
-![monitoring.png](./screenshots/monitoring.png ":size=300")
-
-### Activity
+### **Activity**
 
 Here you find an overview of all activity on the network. Options are `create`, `update`, and `delete`.
 
@@ -45,7 +42,7 @@ Active filters appear at the top of the page:
 > You can refresh the list by pressing the refresh icon ![](../images/icons/icon_reload.png ':size=20') at the top of the page.
 
 
-### Packet Inspection
+### **Packet Inspection**
 
 Packet inspection is the process of examining data packets as they travel across a network to determine their contents. This allows devices like firewalls to detect and block threats like malware, identify specific applications, or manage traffic flow more effectively. 
 
@@ -85,7 +82,7 @@ Active filters appear at the top of the page:
 
 
 
-### Web Filter Monitoring
+### **Web Filter Monitoring**
 
 Web Filter Monitoring is the continuous observation and analysis of a Domain Name System to ensure domain name resolution is reliable, fast, and secure. This process checks that DNS consistently translates domain names into IP addresses without delays, errors, or malicious changes, which is crucial for maintaining website availability and security. 
 
@@ -120,177 +117,135 @@ Active filters appear at the top of the page:
 > You can refresh the list by pressing the refresh icon ![](../images/icons/icon_reload.png ':size=20') at the top of the page.
 
 
-## EDR
+### **App Authentication**
 
-<!-- tabs:start -->
-
-### **Malicious Files**
-
-Detected malicious files are to be find in this section. You can see date and time of the detection, on which device it is detected, the involved user and filename, the level of severity and the action taken. 
-
-  ![malicious_file.png](./screenshots/malicious_file.png ":size=700")
-
->[!NOTE]
->A file can be added to the whitelist by clicking on the plus sign at the end of its row.
-
-##### Details of a malicious file
-
-Clicking on the corresponding strip of a malicious file opens a detailed view with additional information. 
-
-![malicious_file_details.png](./screenshots/malicious_file_details.png ":size=500")
-
-##### Sorting the Malicious Files list
-
-You can sort the list alphabetically by any listed field: timestamp, device, user, security level, filename, action taken.
-
-##### Filter the Malicious Files list
-
-You can search the list using the search box at the top of the page. 
-
-Use the search box to enter keywords and filter the malicious files list.
-
-Next to the search box, there is a filter icon ![](../images/icons/icon_filter.png ':size=20'). When clicked, it reveals advanced filtering options where you can define additional conditions based on the following three elements:
-
-- **Property**: A dropdown menu where you choose the field to filter on.
-- **Match type**: A dropdown that allows you to select how to match the value (`is`, `contains`, or `is not`).
-- **Value**: Enter or select the value to match, depending on the selected property.
-
-![malicious_file_filter.png](./screenshots/malicious_file_filter.png ':size=500')
-
-To add multiple filters you can press the filter icon ![](../images/icons/icon_filter.png ':size=20') again and then press the `+` button.
-
-Active filters appear at the top of the page:
-
-![active_filters.png](./screenshots/active_filters_malfiles.png ':size=600')
+The App Authentication view gives you real-time visibility into who is accessing your connected applications, which authentication protocols are being used, and whether those sign-in attempts succeeded or were blocked.
 
 
-> [!TIP]
-> You can refresh the list by pressing the refresh icon ![](../images/icons/icon_reload.png ':size=20') at the top of the page.
+#### Sign-in Activity
 
-### **File Anomalies**
+Under the Sign-in Activity tab, each row represents an authentication attempt to a Single Sign-On (SSO) integrated application.
 
-File anomalies are unexpected changes or behaviors in file systems, often detected by security tools as signs of malware (like ransomware encrypting files), data corruption, or policy violations, involving sudden large-scale creations/deletions/modifications, access issues (permission changes), or structural oddities within executable files (PE files).
-
-![file_anomalies.png](./screenshots/file_anomalies.png ":size=700")
-
-##### Details of a file anomaly
-
-Clicking on the corresponding strip of a file anomaly opens a detailed view with additional information. 
-
-![file_anomalies_details.png](./screenshots/file_anomalies_details.png ":size=500")
-
-##### Sorting the File Anomalies list
-
-You can sort the list alphabetically by any listed field: timestamp, device, user, security level, anomaly type, process, action taken.
-
-##### Filter the File Anomalies list
-
-You can search the list using the search box at the top of the page. 
-
-Use the search box to enter keywords and filter the file anomalies list.
-
-Next to the search box, there is a filter icon ![](../images/icons/icon_filter.png ':size=20'). When clicked, it reveals advanced filtering options where you can define additional conditions based on the following three elements:
-
-- **Property**: A dropdown menu where you choose the field to filter on.
-- **Match type**: A dropdown that allows you to select how to match the value (`is`, `contains`, or `is not`).
-- **Value**: Enter or select the value to match, depending on the selected property.
-
-![file_anomaly_filter.png](./screenshots/file_anomaly_filter.png ':size=500')
-
-To add multiple filters you can press the filter icon ![](../images/icons/icon_filter.png ':size=20') again and then press the `+` button.
-
-Active filters appear at the top of the page:
-
-![active_filters.png](./screenshots/active_filters_anomalies.png ':size=600')
+![sign_in_activity.png](./screenshots/sign_in_activity.png ":size=700")
 
 
-> [!TIP]
-> You can refresh the list by pressing the refresh icon ![](../images/icons/icon_reload.png ':size=20') at the top of the page.
+##### How to Read the Columns
 
+
+| Column | Description | Example from Table |
+| :--- | :--- | :--- |
+| **Time** | The exact date and time the authentication attempt occurred. | `Oct 19, 2026 5:52:34 PM` |
+| **Application** | The name of the integrated application the user attempted to access. | `StageBench BookStack OIDC` |
+| **Protocol** | The authentication standard used to verify the sign-in request (e.g., `OIDC` or `SAML`). | `OIDC` |
+| **User** | The email address or identifier of the user attempting to sign in. Shows `Not identified` if authentication failed before the user could be verified. | `qa-client@stagebench.test` |
+| **Event** | A specific description of what occurred during the authentication flow. | `OIDC authorization completed` |
+| **Outcome** | The final result of the sign-in attempt:<br>• **Success:** Authentication succeeded and access was granted.<br>• **Denied:** Access was blocked due to policy rules, missing permissions, or invalid credentials.<br>• **Failure:** The authentication flow failed due to a technical error, misconfiguration, or incomplete login. | `Success` |
+
+
+
+##### How to Interpret the Example Data
+
+Looking at the log entries in the table, you can distinguish between normal user logins, policy blocks, and configuration or user errors:
+
+- Successful Login (Success):
   
+  At 5:52:34 PM, qa-client@stagebench.test successfully logged into StageBench BookStack OIDC (OIDC authorization completed).
 
-### **Network Anomalies**
+- Blocked Access (Denied):
+  
+  At 5:39:55 PM and 5:41:31 PM, mathias.deweerdt@jimber.io attempted to sign in via SAML, resulting in SAML sign-in failed with an outcome of Denied. This typically means the user is not assigned to the application or does not meet a required access policy.
 
-Network anomaly detection identifies unusual patterns in network traffic, going beyond known threats (signatures) to spot new attacks (zero-days), policy violations, or performance issues by establishing a baseline of normal behavior and flagging significant deviations.
+- Incomplete or Failed Flow (Failure):
+  
+  At 5:48:57 PM, an OIDC login failed (OIDC authorization failed) with the user listed as Not identified. This usually occurs when a user abandons the login screen, enters invalid details before identity resolution, or encounters an SSO configuration mismatch.
 
-![network_anomalies.png](./screenshots/network_anomalies.png ":size=700")
-
-##### Details of a network anomaly
-
-Clicking on the corresponding strip of a network anomaly opens a detailed view with additional information. 
-
-![nw_anomalies_details.png](./screenshots/nw_anomalies_details.png ":size=500")
-
-##### Sorting the Network Anomalies list
-
-You can sort the list alphabetically by any listed field: timestamp, device, user, security level, anomaly type, source, destination, action taken.
-
-##### Filter the Network Anomalies list
+##### Filter the Sign-in Activity List
 
 You can search the list using the search box at the top of the page. 
 
-Use the search box to enter keywords and filter the network anomalies list.
+Use the search box to enter keywords and filter the Sign-in Activity List.
 
 Next to the search box, there is a filter icon ![](../images/icons/icon_filter.png ':size=20'). When clicked, it reveals advanced filtering options where you can define additional conditions based on the following three elements:
 
 - **Property**: A dropdown menu where you choose the field to filter on.
-- **Match type**: A dropdown that allows you to select how to match the value (`is`, `contains`, or `is not`).
+- **Match type**: A dropdown that allows you to select how to match the value (`equals`, or `NOT`).
 - **Value**: Enter or select the value to match, depending on the selected property.
 
-![nw_anomaly_filter.png](./screenshots/nw_anomaly_filter.png ':size=500')
+![sign_in_activity_filter.png](./screenshots/sign_in_activity_filter.png ':size=500')
 
 To add multiple filters you can press the filter icon ![](../images/icons/icon_filter.png ':size=20') again and then press the `+` button.
 
 Active filters appear at the top of the page:
 
-![active_filters.png](./screenshots/active_filters_nw_anomalies.png ':size=600')
+![active_filters_sign_in.png](./screenshots/active_filters_sign_in.png ':size=700')
 
 
 > [!TIP]
 > You can refresh the list by pressing the refresh icon ![](../images/icons/icon_reload.png ':size=20') at the top of the page.
 
 
+#### Authentication Events
+
+While Sign-in Activity summarizes final login results, the Authentication Events tab provides a granular, step-by-step audit trail of the entire authentication lifecycle.
+
+![authentication_events.png](./screenshots/authentication_events.png ":size=700")
+
+
+Each row logs an individual protocol step—such as receiving an initial authentication request, issuing a SAML assertion, or completing an OIDC authorization—allowing you to trace exactly how a sign-in flow progressed.
+
+##### How to Read the Columns
+
+
+| Column | Description | Example from Table |
+| :--- | :--- | :--- |
+| **Time** | The exact date and time the authentication step occurred. | `Oct 19, 2026 5:41:56 PM` |
+| **Application** | The integrated application involved in the authentication flow. | `StageBench BookStack SAML` |
+| **Protocol** | The authentication protocol used for the step (`OIDC` or `SAML`). | `SAML` |
+| **User** | The email address of the authenticated user. Displays `Not identified` during early protocol steps before the user's identity has been verified. | `qa-client@stagebench.test` |
+| **Event** | The specific protocol action recorded during the flow (e.g., `SAML request accepted`, `SAML assertion issued`, `OIDC authorization completed`). | `SAML assertion issued` |
+| **Outcome** | The result of that individual step:<br>• **Success:** The protocol step completed without errors.<br>• **Failure:** The step encountered a technical error, misconfiguration, or aborted flow. | `Success` |
 
 
 
-### **Unsigned Binaries**
+##### How to Interpret the Example Data
 
-The detection of unsigned binaries is a crucial security practice used to identify potential malware or unauthorized software within a system. Binaries (executable files, DLLs, etc.) should ideally be digitally signed by a trusted publisher using a certificate to verify their origin and ensure they haven't been tampered with. Unsigned or improperly signed binaries are often used by adversaries to evade security measures. 
+Because Authentication Events breaks a login down into individual steps, a single user sign-in often generates multiple rows:
+1. Initial Request (5:41:45 PM):
 
-![unsigned_binaries.png](./screenshots/unsigned_binaries.png ":size=700")
+  An application initiates a login, logging SAML request accepted with an outcome of `Success`. Because the user has not logged in yet at this stage, User displays as `Not identified`.
 
-##### Details of a unsigned binary
+2. Identity Verification & Assertion (5:41:56 PM):
 
-Clicking on the corresponding strip of a network anomaly opens a detailed view with additional information. 
+  Once the user successfully authenticates, the system logs SAML assertion issued and populates the User column (qa-client@stagebench.test).
 
-![binary_details.png](./screenshots/binary_details.png ":size=500")
+3. Aborted or Failed Flows (5:48:57 PM):
 
-##### Sorting the Unsigned Binaries list
+  If a flow fails before the user's identity is confirmed (such as OIDC authorization failed), the Outcome is marked as `Failure` and User remains `Not identified`.
 
-You can sort the list alphabetically by any listed field: timestamp, device, user, security level, filename, action taken.
 
-##### Filter the Unsigned Binaries list
+##### Filter the Authentication Events List
 
 You can search the list using the search box at the top of the page. 
 
-Use the search box to enter keywords and filter the unsigned binary list.
+Use the search box to enter keywords and filter the Authentication Events List.
 
 Next to the search box, there is a filter icon ![](../images/icons/icon_filter.png ':size=20'). When clicked, it reveals advanced filtering options where you can define additional conditions based on the following three elements:
 
 - **Property**: A dropdown menu where you choose the field to filter on.
-- **Match type**: A dropdown that allows you to select how to match the value (`is`, `contains`, or `is not`).
+- **Match type**: A dropdown that allows you to select how to match the value (`equals`, or `NOT`).
 - **Value**: Enter or select the value to match, depending on the selected property.
 
-![unsigned_binary_filter.pn](./screenshots/unsigned_binary_filter.png ':size=500')
+![sign_in_activity_filter.png](./screenshots/sign_in_activity_filter.png ':size=500')
 
 To add multiple filters you can press the filter icon ![](../images/icons/icon_filter.png ':size=20') again and then press the `+` button.
 
 Active filters appear at the top of the page:
 
-![active_filters.png](./screenshots/active_filters_unsigned_binary.png ':size=600')
+![authentication_events_filter.png](./screenshots/authentication_events_filter.png ':size=700')
 
 
 > [!TIP]
 > You can refresh the list by pressing the refresh icon ![](../images/icons/icon_reload.png ':size=20') at the top of the page.
 
-<!-- tabs:end -->
+
+  <!-- tabs:end -->

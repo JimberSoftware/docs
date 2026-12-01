@@ -218,6 +218,11 @@ Device isolation can be enabled when creating the server, or when updating the s
 
 ![enable_secure_mode.png](./screenshots/enable_secure_mode.png ':size=500')
 
+##### **Posture Policies**
+
+![posture_policies.png](./screenshots/posture_policies.png ':size=500')
+
+
 <!-- tabs:end -->
 
 ---
@@ -236,4 +241,5 @@ A server can be deleted by clicking on the delete icon ![](../../images/icons/ic
 
 You will receive a warning before the device is permanently deleted:
 
-![delete_server.png](./screenshots/delete_server.png ':size=300')
+![delete_server.png](./screenshots/delete_server.png ':size=400')
+

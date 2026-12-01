@@ -63,6 +63,7 @@
   - [DATA LAKE](./monitoring/data_lake)
   - [MONITORING](./monitoring/monitoring)
   - [INSIGHTS](./monitoring/insights.md)
+  - [POSTURES](./monitoring/postures.md)
   - [EDR](./monitoring/edr_monitoring.md)
   
 - [**CONTACT**](./contact/index)
