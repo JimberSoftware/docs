@@ -166,7 +166,7 @@ You can review the used **Tags** by pressing the`Tags`button at the top of the p
 
 In the overview of the servers you can see which servers are online or offline.
 
-An online server will appear in the overview with a green dot. An offline server will appear in the overview with a red dot. When a server update is available, it will be indicated by the green update icon ![](../../images/icons/icon_update.png ':size=20'). Hover over the icon to see which update it refers to.
+An online server will appear in the overview with a **_<span style="color: green;">green</span>_** dot. An offline server will appear in the overview with a **_<span style="color: red;">red</span>_** dot. When a server update is available, it will be indicated by the green update icon ![](../../images/icons/icon_update.png ':size=20'). Hover over the icon to see which update it refers to.
 
 ![updating_server.png](./screenshots/updating_server.png ':size=800')
 
@@ -180,7 +180,7 @@ Click the update icon ![](../../images/icons/icon_update.png ':size=20') to init
 
 ![server online.png](./screenshots/server_online.png ':size=800')
 
-Clicking on the corresponding strip of a specific server opens a new window with more details, installed firewalls or antivirus, installed interfaces, security settings, and Device isolation exceptions.
+Clicking on the corresponding strip of a specific server opens a new window with more details, installed firewalls or antivirus, installed interfaces, security settings, secure mode exceptions, and posture policies.
 
 <!-- tabs:start -->
 

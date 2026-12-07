@@ -15,9 +15,11 @@ To create a new native device into the ***_<span style="color: darkblue;">Jimber
 
 ![create_native.png](./screenshots/create_native.png ':size=400')
                     
-The hostname is mandatory and must be alphanumeric. Also the IP address and the network controller are required.
-
-Select the appropriate network controller and enter the valid IP address.
+- The hostname is mandatory and must be alphanumeric. 
+- IP address and the network controller are required.
+- An alias is optional. Type the desired alias(es) and press **_Enter_**.
+- Select the appropriate network controller and enter the valid IP address.
+- Groups can be selected from the dropdown list but is optional.
 
 <!-- > [!IMPORTANT] 
 > Once the Native Device is created, the admin needs to add a [Allow Custom Port](/./rules/customports/customports.md) rule that gives specific groups access to the Native Device (under destination). -->

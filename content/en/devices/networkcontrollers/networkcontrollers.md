@@ -12,9 +12,9 @@ A network controller is a networking device that forwards data packets between t
 
 ### Filter Network Controllers
 
-You can search the list of networkcontrollers using the search box at the top of the page. This helps you quickly find and manage the networkcontroller you're looking for.
+You can search the list of network controllers using the search box at the top of the page. This helps you quickly find and manage the network controller you're looking for.
 
-Use the search box to enter keywords and filter the networkcontroller list.
+Use the search box to enter keywords and filter the network controller list.
 
 Next to the search box, there is a filter icon ![](../../images/icons/icon_filter.png ':size=20'). When clicked, it reveals advanced filtering options where you can define additional conditions based on the following three elements:
 
@@ -28,7 +28,7 @@ To add multiple filters you can press the filter icon ![](../../images/icons/ico
 
 
 > [!TIP]
-> You can refresh the list of networkcontrollers by pressing the refresh icon ![](../../images/icons/icon_reload.png ':size=20') at the top of the page.
+> You can refresh the list of network controllers by pressing the refresh icon ![](../../images/icons/icon_reload.png ':size=20') at the top of the page.
 
 ### Cloud Network Controller (default)
 
@@ -102,7 +102,7 @@ When the primary returns and reports that its Network Controller services are re
 > The HA connection detects appliance availability, not upstream network health. A failure that leaves the primary running and reachable over the HA link does not promote the secondary.
 
 > [!INFO]
-> When an update for a Network Controller is available, a green update icon ![](../../images/icons/icon_update.png ':size=20') will appear. Click the icon to initiate the update.
+> When an update for a Network Controller is available, a green update icon ![](../../images/icons/icon_update.png ':size=20') will appear. Hover over the icon to see which update it refers to. Click the icon to initiate the update. 
 >
 > ![nc_onpremise_update.png](./screenshots/nc_onpremise_update.png ':size=800')
 

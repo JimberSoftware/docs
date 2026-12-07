@@ -325,12 +325,15 @@ A posture policy is a set of rules and automated decision criteria that evaluate
 
 To create a posture policy into the platform, click on the `+ Create new` button located at the upper right corner of the interface.
 
+>[!ATTENTION]
+>Select the group where the policy should be applied.
+
 ![posture_policy.png](./screenshots/posture_policy.png ':size=600')
 
 ![create_posture_policy.png](./screenshots/create_posture_policy.png ':size=400')
 
 1. Select the posture check this policy should evaluate.
-2. Select the operating systems where this posture policy will be enabled.
+2. Select the operating systems where this posture policy will be enabled, if a choice is offered.
 3. Choose your preferred settings.
 4. Choose wherefor the policy is required: SASE network connection, and/or cloud authentication.
 5. Create the policy, by clicking on the `Create` button.  
@@ -338,7 +341,7 @@ To create a posture policy into the platform, click on the `+ Create new` button
 ![posture_policy_settings.png](./screenshots/posture_policy_settings.png ':size=400')
 
 >[!ATTENTION]
->Before the policy is created you get an important warning!
+>When SASE network connection or cloud authentication is required, you get an important warning before the policy is created.
 >
 >![warning_posture_policy.png](./screenshots/warning_posture_policy.png ':size=400')
 

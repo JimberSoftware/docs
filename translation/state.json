@@ -233,14 +233,14 @@
                 "devices/nativedevices/nativedevices.md": {
                     "glossary_hash": "9affbdadb21e8f9b35810e3efb366c0b3ec383c91b9e74bef7fea334656ae9ab",
                     "prompt_version": "1",
-                    "source_hash": "43cbba54c43d755bb29d070efde9fe98f3e04ee53da75459bfb9c1fc3822035f",
-                    "translation_hash": "7da0120ca56dd1e6c86a3c8477c194fde96eba3c04b1048c4a69d2eaa4fc90a7"
+                    "source_hash": "87263949e146d287d6dd694be818aa7ff7d698a4551e776239f40d03742c3168",
+                    "translation_hash": "849b9e3ffbbd593b318a27aa45255cfbd6438553c02ccc53b21cc4d0270442ad"
                 },
                 "devices/networkcontrollers/networkcontrollers.md": {
                     "glossary_hash": "9affbdadb21e8f9b35810e3efb366c0b3ec383c91b9e74bef7fea334656ae9ab",
                     "prompt_version": "1",
-                    "source_hash": "d4cb0334d22d1226ab72a287e71ff9814baeb20bf15468c87dccd7c5c5dbebe0",
-                    "translation_hash": "557804679dc429e28b942574d0620a97d8e771ffcda3a2324622e21c60039276"
+                    "source_hash": "63227cc145d1a4279a2c9bc024319fae7cacf498dc9d9c09a9c6c51d93cbb640",
+                    "translation_hash": "2ddd500060e3deb876315b1e698a56749c782f604f8d147094b2356315eb4f1d"
                 },
                 "devices/networkcontrollerssetup/SettingUpServer.md": {
                     "glossary_hash": "9affbdadb21e8f9b35810e3efb366c0b3ec383c91b9e74bef7fea334656ae9ab",
@@ -251,14 +251,14 @@
                 "devices/niacs/niacs.md": {
                     "glossary_hash": "9affbdadb21e8f9b35810e3efb366c0b3ec383c91b9e74bef7fea334656ae9ab",
                     "prompt_version": "1",
-                    "source_hash": "3d06eb0f2eb1a15c0a2fd66e2cac7be2bdf4d7ed03e7716aa9e46d88ddddb43f",
-                    "translation_hash": "d016a593971bc552d54895621d1dc1edd6e96dc9188a438ecb139893ad2b497f"
+                    "source_hash": "51cfc6e90d2e56aefca0bc7a875930654556ecaf2691b83c54cd0d46c1518876",
+                    "translation_hash": "29077ac03676b9913e6d04ba86a633f3d5e129441e0ff12ce56f4b97394c7538"
                 },
                 "devices/servers/servers.md": {
                     "glossary_hash": "9affbdadb21e8f9b35810e3efb366c0b3ec383c91b9e74bef7fea334656ae9ab",
                     "prompt_version": "1",
-                    "source_hash": "028c8d5b0227dae21e839fc59ab35d9efb8551f3541a29a87e9eca8abf2a6abb",
-                    "translation_hash": "f9b4e5b2aa7d3f1987ff388744091b9c1ce8e4dd3385acfa3c9f2380780f33dc"
+                    "source_hash": "af5c38ed5115db2e14523353f831797cedcaa0e7257822e62f3e175601d1df01",
+                    "translation_hash": "9629251ab83c9a33f1fc821dd1aa6dae0a9e2650a6799dc1e77559a2d8004870"
                 },
                 "devices/userdevices/userdevices.md": {
                     "glossary_hash": "9affbdadb21e8f9b35810e3efb366c0b3ec383c91b9e74bef7fea334656ae9ab",
@@ -401,8 +401,8 @@
                 "rules/firewall-policies/firewall-policies.md": {
                     "glossary_hash": "9affbdadb21e8f9b35810e3efb366c0b3ec383c91b9e74bef7fea334656ae9ab",
                     "prompt_version": "1",
-                    "source_hash": "9e1d22756ccabf6cccdf527a24bbe0e71e2a7744aa0c293b4a7b21da82ccb896",
-                    "translation_hash": "6a87cc55ed5d4755283153ebe9d991df51624cb6fff0f1735d8bdab2c0e415e7"
+                    "source_hash": "81947b80129f9d7a0013d8c4303ca3c08ae8f0effee5e18697994c18704e0f9a",
+                    "translation_hash": "b656ef90e1e1e74c2c228e9d7335ebe27f87cc9f10472a21d066b0f44e37470e"
                 },
                 "rules/groupconfiguration/groupconfiguration.md": {
                     "glossary_hash": "9affbdadb21e8f9b35810e3efb366c0b3ec383c91b9e74bef7fea334656ae9ab",
@@ -483,7 +483,7 @@
         }
     },
     "source": {
-        "commit": "4dc24e1a2fefed6bef33428ee4f1d61dced7bc83",
+        "commit": "a48ed9a08b32239a80e55f8dd1e14128fd26f261",
         "path": "apps/docs",
         "repository": "JimberSoftware/jimberfw_signalserver"
     },

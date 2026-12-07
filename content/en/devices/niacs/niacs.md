@@ -28,7 +28,7 @@ Once a device is connected, you can see the via DHCP assigned IP address of the 
 ### Create NIAC
 
 > [!WARNING]
-> Creating a NIAC can only be done by super admins of Jimber.
+> Creating a NIAC can only be done by **super admins** of Jimber.
 
 To create a NIAC into the platform, click on the `+ Create new` button located at the upper right corner of the interface.
 
