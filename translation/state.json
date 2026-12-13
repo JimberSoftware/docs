@@ -483,7 +483,7 @@
         }
     },
     "source": {
-        "commit": "2de475d7c2501adf58a851652e2e54f6256c245a",
+        "commit": "fbce4ec829a5bcb5b04e0bc06b2fbf54ebda2de8",
         "path": "apps/docs",
         "repository": "JimberSoftware/jimberfw_signalserver"
     },
