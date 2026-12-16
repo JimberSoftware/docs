@@ -77,8 +77,8 @@
                 "advanced/entraid/windows-autologin.md": {
                     "glossary_hash": "9affbdadb21e8f9b35810e3efb366c0b3ec383c91b9e74bef7fea334656ae9ab",
                     "prompt_version": "1",
-                    "source_hash": "2d6a35e5a0c7b495ac5dae0d9d27756ae041cfae0f12bd8e792626703c530d85",
-                    "translation_hash": "dd9a0222afce117e61250ea065bfcb2091b72dc58eddc0e4e7607da65aa724f6"
+                    "source_hash": "98e78245f9831ecd6e8dbcfeb287bd4faec2d50a00496687f55ec70e6493d117",
+                    "translation_hash": "461fe26915b301f892500cecf979f4843b5c03b3d8fbf4e16474b1900bb45cb2"
                 },
                 "advanced/hypervisorinstallation/hypervisorinstallation copy.md": {
                     "glossary_hash": "9affbdadb21e8f9b35810e3efb366c0b3ec383c91b9e74bef7fea334656ae9ab",
@@ -483,7 +483,7 @@
         }
     },
     "source": {
-        "commit": "f0791fab0ce9ffb35123cb67118d0c0eb8622f05",
+        "commit": "6c26d10f3a7c5ffd35082d5e16b3197817d68241",
         "path": "apps/docs",
         "repository": "JimberSoftware/jimberfw_signalserver"
     },
