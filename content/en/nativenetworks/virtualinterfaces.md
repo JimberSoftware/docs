@@ -4,7 +4,7 @@ A virtual interface is a software-based, logical network connection that acts as
 
 ### Create Virtual Interface
 
-![create_virtual_interface.png](./screenshots/create_virtual_interface.png ':size=800')
+![create_virtual_interface.png](./screenshots/create_virtual_interface.png ':size=600')
 
 
 - **Interface**
@@ -18,9 +18,12 @@ A virtual interface is a software-based, logical network connection that acts as
     - Search ESP Proposals or enter a custom proposal (required).
 - **Authentication**
     - If authentication is Pre-Shared Key:
+        ![authentication_pre-shared.png ](./screenshots/authentication_pre-shared.png ':size=500')
         - Enter the Local ID and the remote ID.
         - Enter the pre-shared key (required).
+        
     - If authentication is Certificate-based:
+        ![authentication_certificate.png](./screenshots/authentication_certificate.png ':size=500')
         - Enter the local ID.
         - Enter the remote ID (required).
         - Paste CA certificate (required).

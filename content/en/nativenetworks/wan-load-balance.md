@@ -51,7 +51,7 @@ To remove a WAN Interface
 - Select **WAN Load Balance**.
 - Select the correct **Network Controller** from the dropdown at the top left of the page.
 - Open the *Add WAN Interfaces* window in either section.
-- Click the *X* button next to the interface name
+- Uncheck the box next to the interface name (or click the *X* at the bottom of the page).
 
 ![remove-wan-interface.png](./screenshots/remove-wan-interface.png ':size=500')
 

@@ -6,7 +6,7 @@ The page lets you select a native network, enable or disable DHCP, define the IP
 
 ### Configure DHCP Server 
 
-![dhcp-server.png](./screenshots/dhcp-server.png ':size=700')
+![dhcp-server.png](./screenshots/dhcp-server.png ':size=600')
 
 - Choose a **Native Network** from the dropdown at the top left of the page.
 - In the **DHCP Configuration** card
@@ -22,7 +22,7 @@ The page lets you select a native network, enable or disable DHCP, define the IP
         - Enter the required DNS server IP address
         - To add another DNS server, click `+ Add IP Address`.
 
-![dhcp-server-custom-dns.png](./screenshots/dhcp-server-custom-dns.png ':size=500')
+    ![dhcp-server-custom-dns.png](./screenshots/dhcp-server-custom-dns.png ':size=400')
 
 >[!ATTENTION]
 >Don't forget to click `Submit` to implement the changes (button in the upper right corner).

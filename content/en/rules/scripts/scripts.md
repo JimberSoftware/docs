@@ -2,7 +2,7 @@
 
 Within the ***_<span style="color: darkblue;">Jimber SASE Platform</span>_***, you can create and manage user device scripts under the **User Device Scripts** section. These scripts are executed on the user's device and support two types of triggers:
 
-- **On Connect** – triggered when the device connects to the ***_<span style="color: darkblue;">Jimber SASE Platform</span>_*** via the **_Jimber SASE Client_**.  
+- **On Connect** – triggered when the device connects to the ***_<span style="color: darkblue;">Jimber SASE Platform</span>_*** via the **_<span style="color: darkblue;">Jimber SASE Client</span>_**.  
 - **On Disconnect** – triggered when the device disconnects from the platform.
 
 Scripts can be written for a variety of operating systems:

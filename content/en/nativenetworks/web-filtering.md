@@ -9,7 +9,7 @@ You can control common content categories, social media platforms, AI tools, and
 
 ### Configure DNS Filtering
 
-![web-filtering.png](./screenshots/web-filtering.png ':size=600')
+![web-filtering.png](./screenshots/webfiltering.png ':size=600')
 
 - Choose a _Native Network_ from the dropdown at the top left of the page.
 - Review the filtering cards on the page.
@@ -59,11 +59,11 @@ If no custom domains have been added yet, the page shows _No domains on allowlis
 
 ![no_allowlist.png](./screenshots/no_allowlist.png ':size=500')
 
-### Remark
+<!-- ### Remark
 
 If you click the little clock icon in the bottom right, a new window will appear where you can indicate which days the blocklist or the allowlist applies to:
 
-![weekly_schedule.png](./screenshots/weekly_schedule.png ':size=500')
+![weekly_schedule.png](./screenshots/weekly_schedule.png ':size=500') -->
 
 ## Summary
 

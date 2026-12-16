@@ -39,17 +39,18 @@ To set up DNS filtering for a group, follow these steps:
 
     - **Remove Websites**: To remove a website from either list, click the red trash bin icon ![](../../images/icons/icon_delete.png ':size=15') next to the website name.
 
-4. **Time-based Rules**: Set time-based rules to control access (block) to certain sites during specific time slots. Click the clock icon to define when the restrictions should apply. The schedule can be set per day and with multiple time slots. Click + to add an additional time slot:
+<!-- 4. **Time-based Rules**: Set time-based rules to control access (block) to certain sites during specific time slots. Click the clock icon to define when the restrictions should apply. The schedule can be set per day and with multiple time slots. Click + to add an additional time slot:
 
     ![weekly_schedule.png](./screenshots/weekly_schedule.png ':size=350')
 
-    To delete a time slot, click the recycle bin ![](../../images/icons/icon_delete.png ':size=15') next to the time slot you want to delete.
+   To delete a time slot, click the recycle bin ![](../../images/icons/icon_delete.png ':size=15') next to the time slot you want to delete.  -->
 
-5. **Monitor Traffic**: You can also monitor traffic to the blocked or allowed websites to track usage patterns and ensure that the filtering rules are being followed. Use the corresponding toggle to enable or disable each category.
+
+4. **Monitor Traffic**: You can also monitor traffic to the blocked or allowed websites to track usage patterns and ensure that the filtering rules are being followed. Use the corresponding toggle to enable or disable each category.
 
     ![monitor.png](./screenshots/monitor.png ':size=350')
 
-6. **Activate Changes** by clicking the `➢ Submit` button. The rules become active.
+5. **Activate Changes** by clicking the `➢ Submit` button. The rules become active.
 
 > [!WARNING]
 > Always double-check the rules before submitting to ensure the configuration is correct. If you make changes you don’t want to keep, use the `Clear changes` button to revert to the previously saved version.

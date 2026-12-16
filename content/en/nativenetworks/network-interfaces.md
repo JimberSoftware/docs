@@ -36,7 +36,7 @@ Active filters appear at the top of the page:
 
 To create a new Network Interface into the platform, click on the `+ Create new` button located at the upper right corner of the interface.
 
-![create-network-interface.png](./screenshots/create-network-interface.png ':size=700')
+![create-network-interface.png](./screenshots/create-network-interface.png ':size=600')
 
 On the *Create Network Interface* page, complete the *Interface* section:
 
@@ -50,10 +50,12 @@ On the *Create Network Interface* page, complete the *Interface* section:
 - If you selected **Static**, complete the *Static* section:
     - **IP Address (CIDR)**: Enter the interface IP address in CIDR format, for example *192.168.1.1/24*.
     - **Gateway IP Address**: Enter the gateway IP address.
+    - **Primary DNS**: primary DNS IP address (optional).
+    - **Secondary DNS**: secondary DNS IP address (optional).
 - If you selected **DHCP**, the static section is not available:
 
 
- ![static_not_available.png](./screenshots/static_not_available.png ':size=700')
+ ![static_not_available.png](./screenshots/static_not_available.png ':size=600')
 
 
 > [!NOTE]
@@ -65,13 +67,13 @@ On the *Create Network Interface* page, complete the *Interface* section:
 
  Network Interfaces can be edited by clicking on the edit icon ![](../../images/icons/icon_edit.png ':size=20') in their row.
 
-![edit-network-interfaces.png](./screenshots/edit-network-interfaces.png ':size=700')
+![edit-network-interfaces.png](./screenshots/edit-network-interfaces.png ':size=600')
 
 All options are the same as when creating a Network Interface.
 
 
 > [!IMPORTANT]
-> If you change the *IP Address (CIDR)* or *Gateway IP Address*, the DHCP server for that network will be disabled automatically to prevent an invalid configuration. You can enable it again later from the [DHCP Server](./dhcp-server.md) page.
+> If you change the *IP Address (CIDR)* or *Gateway IP Address*, the DHCP server for that network will be disabled automatically to prevent an invalid configuration. You can enable it again later from the [DHCP Server](./nativenetworks/dhcp-server.md) page.
 
 ### Delete a Network Interface
 

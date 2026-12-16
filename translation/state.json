@@ -323,8 +323,8 @@
                 "nativenetworks/dhcp-server.md": {
                     "glossary_hash": "9affbdadb21e8f9b35810e3efb366c0b3ec383c91b9e74bef7fea334656ae9ab",
                     "prompt_version": "1",
-                    "source_hash": "ce344936dcdc9a1fabe618aebb3dea3748b03e9d4ba20fbf434d82bf06c4d142",
-                    "translation_hash": "a2c5e645346b98154a10eead859e3f8b024c8b90e992058ef908b2dfd3d6e32e"
+                    "source_hash": "101f48d2e9b07d3cf4258f0d9e10bb02a3504f60d2bb6df80741607b1c9564ec",
+                    "translation_hash": "b70325ef6516d8cac3a5fe050d48712005f718600c9c80ab36b7e23e02321e8e"
                 },
                 "nativenetworks/index.md": {
                     "glossary_hash": "9affbdadb21e8f9b35810e3efb366c0b3ec383c91b9e74bef7fea334656ae9ab",
@@ -335,8 +335,8 @@
                 "nativenetworks/network-interfaces.md": {
                     "glossary_hash": "9affbdadb21e8f9b35810e3efb366c0b3ec383c91b9e74bef7fea334656ae9ab",
                     "prompt_version": "1",
-                    "source_hash": "81d35e9734ec7256d78b81eb50abf4608836e383ca8fb4e2fc2cdc17492aa53d",
-                    "translation_hash": "5901177c0cac5086d0ff10674f4b2e7608d36901d8be15c9eaad0a93d838ba5b"
+                    "source_hash": "81af17bc8de09f596eeabc253f6ae8d3d622f167ceb56b35a0593ac15a88f3ee",
+                    "translation_hash": "af9cd7bd5d590c00d00448c90dc77bf43a2eb32c192fdc6e102693f238e5721d"
                 },
                 "nativenetworks/networks.md": {
                     "glossary_hash": "9affbdadb21e8f9b35810e3efb366c0b3ec383c91b9e74bef7fea334656ae9ab",
@@ -347,20 +347,20 @@
                 "nativenetworks/virtualinterfaces.md": {
                     "glossary_hash": "9affbdadb21e8f9b35810e3efb366c0b3ec383c91b9e74bef7fea334656ae9ab",
                     "prompt_version": "1",
-                    "source_hash": "3b76a6eec4de6aa0a59267fbbdaef6363b74b95cdeb4cc17ae7c8b33e89cda67",
-                    "translation_hash": "febcce22cc56b1f46a74d1cf8230d1d6c0e1b334f71a8e1e144b30d7f0179bb5"
+                    "source_hash": "f9dbd7faf065c0f2845e0dce48a564b27d033b9acead8a78f3c5fd549ca3caa4",
+                    "translation_hash": "0884c2cddb6c6567d6b11b94b7dc463a3666975f5d3d5fbd92d50a651a52575b"
                 },
                 "nativenetworks/wan-load-balance.md": {
                     "glossary_hash": "9affbdadb21e8f9b35810e3efb366c0b3ec383c91b9e74bef7fea334656ae9ab",
                     "prompt_version": "1",
-                    "source_hash": "d4e025acddce1890471b9a2ec2eae6a5205ace97cd51cc0e6df0f59f88492e09",
-                    "translation_hash": "bdca2ea2d969278d275cb93de941dc84d216a3bffe92e5fdcb2c167ba2c179a5"
+                    "source_hash": "7d434e853d0c3d8d68b5a213799ff0c6cae79c9ecda92deb94b7c657f0a2e008",
+                    "translation_hash": "d9b6ce8f7dd188ec8c451e8c0f0539a7f7239646c814bb6b5ed777da63095783"
                 },
                 "nativenetworks/web-filtering.md": {
                     "glossary_hash": "9affbdadb21e8f9b35810e3efb366c0b3ec383c91b9e74bef7fea334656ae9ab",
                     "prompt_version": "1",
-                    "source_hash": "d83539ed56259041cbc1b91d71e39e31995bf36f101948018072f88ff29090d0",
-                    "translation_hash": "ae2c6075a84aa1eb3806ec13bd5428730ee5cb3d626e9141624c49ba0b74e2e0"
+                    "source_hash": "a0f25d198fbd656cbf79ee780be31c71ecaa9baad97011bcffb4cf49c194c96e",
+                    "translation_hash": "64c8f3380dd5bc0b7f570c13e850619d21009f4870d6843a4ca656252f76a1b7"
                 },
                 "output.md": {
                     "glossary_hash": "9affbdadb21e8f9b35810e3efb366c0b3ec383c91b9e74bef7fea334656ae9ab",
@@ -425,8 +425,8 @@
                 "rules/scripts/scripts.md": {
                     "glossary_hash": "9affbdadb21e8f9b35810e3efb366c0b3ec383c91b9e74bef7fea334656ae9ab",
                     "prompt_version": "1",
-                    "source_hash": "4bf4003fab77ca767e132c3ce7660d770d48b57096e1bbbf2ae7d71c4bebef8f",
-                    "translation_hash": "5d6b919116f54f26beca6feb0243f4ee9945ea53ea680f045dd6a24e8dfdb524"
+                    "source_hash": "55670db6946bb3f172bf3bfdad0c065983d9558e5d22a7ef513bc974a4f24f4f",
+                    "translation_hash": "29f4f280b005c131ad387f1c97bfb5c4b20d2c203307de90e1c50fa4a1c92982"
                 },
                 "rules/security_panel/security_panel.md": {
                     "glossary_hash": "9affbdadb21e8f9b35810e3efb366c0b3ec383c91b9e74bef7fea334656ae9ab",
@@ -443,8 +443,8 @@
                 "rules/webfiltering/webfiltering.md": {
                     "glossary_hash": "9affbdadb21e8f9b35810e3efb366c0b3ec383c91b9e74bef7fea334656ae9ab",
                     "prompt_version": "1",
-                    "source_hash": "6831b0d1c6654bbab5398d0e3da294cc12225b0b2a1b0cb36b5b0c157f766bec",
-                    "translation_hash": "cadbb4149ed3f265ce2e18b1d0cd68b3d785ea7fdcf61ef369a070e63d3d1339"
+                    "source_hash": "f156dc36bc94ef50211a230c1987db1b17a7f5e59aca68e34148e9799c6dcf39",
+                    "translation_hash": "68a86004e14ee5fc542743c19832356f8d36b94329fc83c71eefde555a6ca90a"
                 },
                 "security.md": {
                     "glossary_hash": "9affbdadb21e8f9b35810e3efb366c0b3ec383c91b9e74bef7fea334656ae9ab",
@@ -483,7 +483,7 @@
         }
     },
     "source": {
-        "commit": "cba87278ab5da6a191ddd621a40a19438744507d",
+        "commit": "316866786de37a050e66a097f52f81ac8ca0f499",
         "path": "apps/docs",
         "repository": "JimberSoftware/jimberfw_signalserver"
     },
