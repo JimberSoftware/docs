@@ -371,8 +371,8 @@
                 "rules/app-authentication/app-authentication.md": {
                     "glossary_hash": "9affbdadb21e8f9b35810e3efb366c0b3ec383c91b9e74bef7fea334656ae9ab",
                     "prompt_version": "1",
-                    "source_hash": "b09306521479758cdd664e78a042f932a577b3fc4713c15f775d378bd6610ba2",
-                    "translation_hash": "7a3837caff9dee1a2239c5de42487a923f3b7d86b3471ee8377d890832afd5ac"
+                    "source_hash": "cffefff458c62ab09b03bdfe66966a5ad7d255f817e3c080bac1e9bdb759a75c",
+                    "translation_hash": "ab6138df330a84b44167f6165c1d03493899aea6290afb0b1d92b2020004d255"
                 },
                 "rules/attribute_services/attribute_services.md": {
                     "glossary_hash": "9affbdadb21e8f9b35810e3efb366c0b3ec383c91b9e74bef7fea334656ae9ab",
@@ -483,7 +483,7 @@
         }
     },
     "source": {
-        "commit": "729e1f23f15dde589eb9006a8f79171280e5f45d",
+        "commit": "8f363f714a5463a846109da5984a02b00c8ed3bf",
         "path": "apps/docs",
         "repository": "JimberSoftware/jimberfw_signalserver"
     },

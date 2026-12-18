@@ -52,7 +52,8 @@ Enter the values provided by the service provider:
 - **SP Entity ID:** the unique identifier of the service provider (required).
 - **Primary ACS URL:** the exact endpoint that receives the SAML response (required).
 - **SP Single Logout URL:** an optional endpoint for SP-initiated logout responses.
-- **NameID source and format:** the user value and identifier format expected by the service provider. A persistent identifier is the most privacy-preserving option when the application supports it.
+- **NameID format** specifies how the service provider interprets the identifier.
+- **NameID source** determines the value Jimber sends. The default generated identifier is unique to each user and application. For Microsoft 365 federation, select **Persistent** as the format and **Entra immutable ID** as the source. The Entra sync reads the user's existing `onPremisesImmutableId`. Sign-in with this mapping requires that value.
 
 #### Application Access
 
