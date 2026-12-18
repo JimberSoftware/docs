@@ -185,8 +185,8 @@
                 "company/domains/domains.md": {
                     "glossary_hash": "9affbdadb21e8f9b35810e3efb366c0b3ec383c91b9e74bef7fea334656ae9ab",
                     "prompt_version": "1",
-                    "source_hash": "c28e926a3edbb405e75f5a1fe54b6ca41bdc55dfb49599e482583148d7d33198",
-                    "translation_hash": "d647f26e66e095d2de53f1d781865a8f136a6588f4e39bcc95cb494f3a0183c1"
+                    "source_hash": "d6e32a3b2cce750bac27cb766a66e68937f8c68c98cd3d36de2e2e3e157318c9",
+                    "translation_hash": "85c9c867f7ff05b8d8d1073e48fe718f33114aed4bb2ebef6dc4027809d5b200"
                 },
                 "company/groups/groups.md": {
                     "glossary_hash": "9affbdadb21e8f9b35810e3efb366c0b3ec383c91b9e74bef7fea334656ae9ab",
@@ -483,7 +483,7 @@
         }
     },
     "source": {
-        "commit": "c53594ecffe07008bbac5efc8f577ea9e8e8f053",
+        "commit": "dd83b1fb603886820fb749dde1df814c8c0570dc",
         "path": "apps/docs",
         "repository": "JimberSoftware/jimberfw_signalserver"
     },

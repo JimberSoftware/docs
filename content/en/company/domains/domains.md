@@ -1,19 +1,25 @@
 # ![](../../images/menu/menu_domains.png ':size=25') Domains
 
-Domains play a crucial role in the configuration process of your ***_<span style="color: darkblue;">Jimber SASE Platform</span>_*** settings. They provide the basis for setting up users and administrators, allowing efficient management of your network connections and changes.
+Domains play a crucial role in the configuration process of your **_*<span style="color: darkblue;">Jimber SASE Platform</span>*_** settings. They provide the basis for setting up users and administrators, allowing efficient management of your network connections and changes.
 
 > [!IMPORTANT]
 > Start by registering all domains your organization currently uses. This is a necessary first step before creating users and administrative accounts.
 
-For example, to create a user like *'k.janeway@odyssey.com'*, you must first register the *'odyssey.com'* domain. This highlights the role of domains in setting up your network.
+For example, to create a user like _'k.janeway@odyssey.com'_, you must first register the _'odyssey.com'_ domain. This highlights the role of domains in setting up your network.
 
-![domains.png](./screenshots/domains.png  ':size=800')
+![domains.png](./screenshots/domains.png ':size=800')
 
 ### Create Domain
 
-To establish a new domain, simply click on the `+ Create new` button located at the upper right corner of the interface.
+1. Select **+ Create new** and enter the domain, for example `example.com`.
+2. Copy the **Name** and **Value** into a new TXT record at your DNS provider. If your provider automatically appends `example.com`, enter only `_jimber-verification` as the host.
+3. Save the DNS record, then select **Create** in Jimber. If the record is not visible yet, wait for DNS to update and try again. You can remove the TXT record after Jimber adds the domain.
 
-![create_new_domain.png](./screenshots/create_domain.png  ':size=350')
+The verification value changes daily. Jimber accepts the current and previous day's values. If an older record has expired, reopen the form and publish the new value.
+
+Partner setup also verifies the initial user's email domain. Superadmins can add domains and create partners directly without the TXT step.
+
+![create_new_domain.png](./screenshots/create_domain.png ':size=350')
 
 ### Filter Domains
 
@@ -38,4 +44,3 @@ You will receive a warning before the domain is permanently deleted:
 A warning appears in the top right corner if not all users have been deleted:
 
 ![warning.png](./screenshots/warning.png ':size=200')
-
