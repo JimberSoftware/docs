@@ -2,7 +2,7 @@
 
 Zero Trust Outbound (ZTO) controls internet access for user devices, servers, and NIACs. When ZTO is enabled, outbound internet traffic from these endpoints is blocked unless an enabled outbound policy allows it.
 
-To make the initial setup easier, the platform can create a **Standard Internet** service and three outbound policies automatically. You can enable ZTO and create these defaults while creating a customer, or enable it later from the customer's configuration.
+Every company has a **Standard Internet** service for use in firewall policies, even if its plan excludes ZTO. The service defines common traffic such as HTTP, HTTPS, NTP, email, and ICMP. The service alone grants no access.
 
 > [!IMPORTANT]
 > Enabling ZTO changes the company from unrestricted endpoint internet access to policy-controlled access. Make sure the required outbound policies are enabled before users and devices need internet access.
@@ -12,14 +12,13 @@ To make the initial setup easier, the platform can create a **Standard Internet*
 
 ## What Is Created Automatically?
 
-The first time ZTO is enabled, the platform creates:
+When you first enable ZTO, the platform reuses the service and its current rules for these outbound policies.
 
-- A **Standard Internet** service containing rules for common internet traffic, including HTTP, HTTPS, DNS, NTP, email, and ICMP.
 - **Standard Internet - Users**, with `All Users` as its source.
 - **Standard Internet - Servers**, with `All Servers` as its source.
-- **Standard Internet - NIACs**, with `All NIACs` as its source.
+- **Standard Internet - NIACs**, with `All NIACs` as its source, on plans with Cloud Controller.
 
-All three policies are outbound policies. They use the **Standard Internet** service and have `Internet` as their destination.
+Each policy has `Internet` as its destination.
 
 ![Standard Internet policies](./screenshots/standard-internet-policies.png ':size=1000')
 
@@ -35,7 +34,7 @@ Use this option when ZTO should be active as soon as a new customer is created.
 
 ![Enable ZTO during customer creation](./screenshots/enable-zto-during-customer-creation.png ':size=420')
 
-The platform enables ZTO and creates the Standard Internet service and all three default policies. The policies are enabled, so Users, Servers, and NIACs keep access to the standard internet services from the start.
+The platform enables ZTO and the default outbound policies so the covered endpoints keep access to standard internet services.
 
 > [!INFO]
 > The **Enable ZTO** option is shown only when the selected plan includes the Zero Trust Outbound module. Selecting a plan without that module hides the option and leaves ZTO disabled.
@@ -48,14 +47,14 @@ Use the company configuration when the customer already exists or ZTO was not en
 2. Go to **Company** > **Configuration**.
 3. In the **Misc** section, turn on **Zero Trust Outbound**.
 4. Confirm the Zero Trust Outbound warning.
-5. Choose whether to keep **Allow internet** enabled:
-    - **Enabled**: the three automatic policies are created and enabled.
-    - **Disabled**: the policies are created but remain disabled. Internet access is blocked until an appropriate outbound policy is enabled.
+5. Choose whether to keep **Allow internet** enabled.
+    - Leave it on to create and enable the default policies.
+    - Turn it off to create the policies without enabling them. Internet access stays blocked until you enable an appropriate outbound policy.
 6. Click **Apply**.
 
 ![Enable ZTO in company configuration](./screenshots/enable-zto-in-company-configuration.png ':size=1000')
 
-The Standard Internet service and policies are created only the first time ZTO is enabled. Turning ZTO off and on again does not create duplicates or reset existing policies.
+Turning ZTO off and on again preserves the service and policies, including any customizations.
 
 > [!TIP]
 > If ZTO is enabled without **Allow internet**, review the policies immediately and enable only the access the customer requires.

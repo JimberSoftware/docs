@@ -17,8 +17,8 @@
                 "ZTO/README.md": {
                     "glossary_hash": "9affbdadb21e8f9b35810e3efb366c0b3ec383c91b9e74bef7fea334656ae9ab",
                     "prompt_version": "1",
-                    "source_hash": "0b6f95084ba70f6b5f72532f77eee8730914b9bf0b14cf1d589cb98eae5390cc",
-                    "translation_hash": "11494c7d035d9e263bbc30201ab561c76bb52c4183bc58ea879db8f4aa8b76cd"
+                    "source_hash": "8dc295476b9af94ae8223a7156d2ba5a6f3c5682376add7bbedaf4fa528b659e",
+                    "translation_hash": "ea56d798ae3a67f10f651846f5e031ee1b7be716b454e083856f821e8b0e0a53"
                 },
                 "_sidebar.md": {
                     "glossary_hash": "9affbdadb21e8f9b35810e3efb366c0b3ec383c91b9e74bef7fea334656ae9ab",
@@ -483,7 +483,7 @@
         }
     },
     "source": {
-        "commit": "dd23ecf2cff8d0149ce21242f5f74c615cce1d7c",
+        "commit": "438b42d1fe6109e18c659124ed2b419dec55522a",
         "path": "apps/docs",
         "repository": "JimberSoftware/jimberfw_signalserver"
     },
