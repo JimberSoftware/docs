@@ -85,6 +85,17 @@ secondary confirms the connection and enters standby.
 
 ![Secondary Network Controller connected to the primary](./screenshots/high-availability-secondary-ready.png ':size=700')
 
+## Check the HA status
+
+Open **Devices > Network Controllers**. Both appliances share one entry.
+Select the controller to see which node last reported to Signal.
+
+- **Configured** means the primary has reported its HA role. Signal has no recent confirmation of a heartbeat connection to the secondary. Hover over the warning triangle to see **Secondary not found**.
+- **Connected** means the primary has confirmed a heartbeat connection to the secondary.
+- **Failover** means the secondary has taken over. The HA label turns orange and shows a warning triangle.
+
+To receive an email when the secondary takes over, enable **High Availability Notifications** in the company or user notification settings and select **Apply**. Repeated reports from the active secondary do not send more emails.
+
 ## Test failover and handback
 
 Perform a controlled test after both Network Controllers are configured:

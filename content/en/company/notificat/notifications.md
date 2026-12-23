@@ -17,6 +17,8 @@ In the email addresses field, you can enter the email addresses of the people wh
     - Notifications include when a NIAC is down for more than 3 minutes and when it comes back online.
 - **Network Controller Notifications**
     - Notifications include when a Network Controller is down for more than 3 minutes and when it comes back online.
+- **High Availability Notifications**
+    - Receive an email when the secondary Network Controller takes over from the primary.
 - **Microsoft Entra ID Sync Notifications**
     - Notifications include when the platform fails to synchronize properly with Microsoft Entra ID.
 - **Device Approval Notifications**

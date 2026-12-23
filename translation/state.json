@@ -119,8 +119,8 @@
                 "advanced/networkcontrollerssetup/high-availability.md": {
                     "glossary_hash": "9affbdadb21e8f9b35810e3efb366c0b3ec383c91b9e74bef7fea334656ae9ab",
                     "prompt_version": "1",
-                    "source_hash": "03de20355c5e07026a6df4af2d82ef29b7e1097238cd6e8c4e74930acf459993",
-                    "translation_hash": "3651f96242170f9e0c0e2f88829ba5904eaf92defa6a7df4a5a881ecee037c81"
+                    "source_hash": "500048781cb7c2f5a34d284259508e069c23d680610f709fa43b979ddcad944b",
+                    "translation_hash": "e2057390719422a1e40aa8a028c70434b7448594f8cf9940d36261c8058df564"
                 },
                 "advanced/personalaccesstokens/personalaccesstokens.md": {
                     "glossary_hash": "9affbdadb21e8f9b35810e3efb366c0b3ec383c91b9e74bef7fea334656ae9ab",
@@ -215,8 +215,8 @@
                 "company/notificat/notifications.md": {
                     "glossary_hash": "9affbdadb21e8f9b35810e3efb366c0b3ec383c91b9e74bef7fea334656ae9ab",
                     "prompt_version": "1",
-                    "source_hash": "eb8cf472ae56d0f431e3392aa3bbfa03bafc4bc87255d1082932e1fafec2ab3b",
-                    "translation_hash": "019f86bab906a95207f86831b9d786c21785a1c725a287032b87dd3cefa18280"
+                    "source_hash": "b4953d21fabdd199f3f44f6bc50e18c70316f8e06eb0f3443512b6373f5831b4",
+                    "translation_hash": "be2c433bd10de650af62d0bf1b06a5e2823b97b605362206fb0c9a1aec120752"
                 },
                 "company/users/users.md": {
                     "glossary_hash": "9affbdadb21e8f9b35810e3efb366c0b3ec383c91b9e74bef7fea334656ae9ab",
@@ -495,7 +495,7 @@
         }
     },
     "source": {
-        "commit": "72646ce7e232e59ee05b9d12bcc5a0d74c1a5dc5",
+        "commit": "ee9d24e9b0b7f5c7a7e7823aacd18472727c27a5",
         "path": "apps/docs",
         "repository": "JimberSoftware/jimberfw_signalserver"
     },
