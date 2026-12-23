@@ -10,7 +10,8 @@ from argparse import ArgumentParser
 from pathlib import Path
 
 
-LANGUAGE_INDEX = r"""<!doctype html>
+# Keep the previous renderer for snapshots from before the shared Signal interface.
+LEGACY_INDEX = r"""<!doctype html>
 <html lang="{code}">
     <head>
         <meta charset="UTF-8" />
@@ -204,6 +205,34 @@ def normalize_base_path(base_path: str) -> str:
     return posixpath.normpath(normalized)
 
 
+def render_shared_index(
+    repository: Path, template: str, code: str, languages: dict, base_path: str
+) -> str:
+    labels_path = repository / "translation/interface" / f"{code}.json"
+    labels = (
+        json.loads(labels_path.read_text(encoding="utf-8"))
+        if labels_path.exists()
+        else {}
+    )
+    settings = json.dumps(
+        {
+            "languages": {key: value["name"] for key, value in languages.items()},
+            "labels": labels,
+        },
+        ensure_ascii=False,
+    ).replace("<", "\\u003c")
+    prefix = f"{base_path}/{code}/"
+    return (
+        template.replace('<html lang="en">', f'<html lang="{code}">')
+        .replace("/docs/", prefix)
+        .replace(
+            "<!-- docs-localization -->",
+            f'<script type="application/json" id="docs-locales">{settings}</script>\n'
+            f'        <script src="{prefix}localize.js"></script>',
+        )
+    )
+
+
 def build(repository: Path, base_path: str = "/documentation") -> Path:
     config = json.loads(
         (repository / "translation/config.json").read_text(encoding="utf-8")
@@ -229,17 +258,38 @@ def build(repository: Path, base_path: str = "/documentation") -> Path:
     if cname.exists():
         shutil.copy2(cname, output / "CNAME")
 
-    for code, language in languages.items():
+    template_path = repository / "shared/index.html"
+    template = template_path.read_text(encoding="utf-8") if template_path.exists() else ""
+    shared_interface = "<!-- docs-localization -->" in template
+    if shared_interface:
+        for asset in (
+            "docs.js",
+            "article.css",
+            "home.css",
+            "article-pdf.js",
+            "last-updated.json",
+            "images/signal/share.svg",
+        ):
+            if not (repository / "shared" / asset).is_file():
+                raise ValueError(f"Missing required Signal documentation asset: {asset}")
+    for code in languages:
         destination = output / code
         overlay(repository / "shared", destination)
         overlay(repository / "content" / code, destination)
+        if shared_interface:
+            shutil.copy2(repository / "translation/localize.js", destination / "localize.js")
+            (destination / "index.html").write_text(
+                render_shared_index(repository, template, code, languages, base_path),
+                encoding="utf-8",
+            )
+            continue
         options = "\n".join(
             f'                <option value="{option_code}"'
             f'{" selected" if option_code == code else ""}>{option["name"]}</option>'
             for option_code, option in languages.items()
         )
         (destination / "index.html").write_text(
-            LANGUAGE_INDEX.format(
+            LEGACY_INDEX.format(
                 code=code,
                 options=options,
                 supported=json.dumps(supported),

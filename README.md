@@ -14,12 +14,23 @@ a `signalserver-docs-changed` repository dispatch. The watched source branch is
 defined in `deployment/environments.json`; testing currently follows the current
 `development` branch. The workflow performs these operations atomically:
 
-1. Sparse-checks out `apps/docs` from Signalserver.
+1. Checks out the Signalserver docs, SVG icons and Git date generator.
 2. Mirrors English Markdown into `content/en` and shared assets into `shared`.
 3. Translates files whose source, prompt, or glossary hash changed.
 4. Validates protected Markdown, translation state, and the rendered site.
 5. Commits directly to `main` only when every step succeeds.
 6. Builds a container and deploys changed documentation to testing.
+
+## Shared interface
+
+The sync takes the landing page and article tools from Signalserver, along with
+the icons and `last-updated.json`. All languages display the same source article
+revision date. Each language has its own search index and URL prefix.
+
+`scripts/build_site.py` adds the configured languages and interface labels to
+the shared template. Edit French interface labels in `translation/interface/fr.json`.
+The English source strings are the keys. Snapshots that predate the shared
+template use the previous renderer until their next sync.
 
 ## Deployment
 
