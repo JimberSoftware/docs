@@ -57,8 +57,13 @@ jobs:
           ref: ${{ steps.environment.outputs.source_ref }}
           path: .upstream
           ssh-key: ${{ secrets.SIGNALSERVER_DEPLOY_KEY }}
+          fetch-depth: 0
+          persist-credentials: false
           sparse-checkout: |
-            apps/docs
+            /apps/docs/
+            /packages/icons/src/*.svg
+            /scripts/docs-last-updated.mjs
+            /.nvmrc
           sparse-checkout-cone-mode: false
 
       - name: Read source revision
@@ -69,6 +74,20 @@ jobs:
       - name: Install translation dependencies
         if: steps.environment.outputs.enabled == 'true' && steps.credentials.outputs.ready == 'true'
         run: pip install -r requirements.txt
+
+      - uses: actions/setup-node@v6
+        if: steps.source.outputs.sha != '' && hashFiles('.upstream/scripts/docs-last-updated.mjs') != ''
+        with:
+          node-version-file: .upstream/.nvmrc
+          package-manager-cache: false
+
+      - name: Prepare the same article dates and icons as the Signal docs build
+        if: steps.source.outputs.sha != '' && hashFiles('.upstream/scripts/docs-last-updated.mjs') != ''
+        working-directory: .upstream
+        run: |
+          node scripts/docs-last-updated.mjs
+          mkdir -p apps/docs/images/signal
+          cp packages/icons/src/*.svg apps/docs/images/signal/
 
       - name: Synchronize and translate
         if: steps.environment.outputs.enabled == 'true' && steps.credentials.outputs.ready == 'true'
