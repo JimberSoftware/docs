@@ -33,3 +33,4 @@ The **Advanced** section includes powerful features and integrations for complex
 
 - [Personal Access Tokens](./advanced/personalaccesstokens/personalaccesstokens.md)  
   Generate and manage Personal Access Tokens (PATs) from the Settings page to securely authenticate and test API requests through the `Swagger` UI using your user identity.
+

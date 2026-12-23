@@ -1,5 +1,7 @@
 # EDR Monitoring
 
+Continuously monitors endpoint activity to detect suspicious behavior, identify potential security threats, and enable rapid investigation and response to security incidents.
+
 <!-- tabs:start -->
 
 ### **Malicious Files**

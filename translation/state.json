@@ -20,17 +20,23 @@
                     "source_hash": "8dc295476b9af94ae8223a7156d2ba5a6f3c5682376add7bbedaf4fa528b659e",
                     "translation_hash": "ea56d798ae3a67f10f651846f5e031ee1b7be716b454e083856f821e8b0e0a53"
                 },
+                "_sidebar copy.md": {
+                    "glossary_hash": "9affbdadb21e8f9b35810e3efb366c0b3ec383c91b9e74bef7fea334656ae9ab",
+                    "prompt_version": "1",
+                    "source_hash": "adebc299bf9caf0351dbf58aa385b9c019d3c4dd84b0803a25527bacbb2940e2",
+                    "translation_hash": "c0a53b35409962f15fd6985c4f84b850e88d3d94780fa8ff6fcd8442ba1ac876"
+                },
                 "_sidebar.md": {
                     "glossary_hash": "9affbdadb21e8f9b35810e3efb366c0b3ec383c91b9e74bef7fea334656ae9ab",
                     "prompt_version": "1",
-                    "source_hash": "b6e8212a1f4724d5590ba755c231eb98f0c98a62651a0eca0f89cb379a4bd666",
-                    "translation_hash": "d46e1cdfe793e4368ebd0b81ebe495d54d55d1ba6d92fda0e645e460883fc84a"
+                    "source_hash": "1b759498feeabb49062378226827d9018b3f7786d5ac4413728d45ccaa7ff7eb",
+                    "translation_hash": "2ae15b63c0c6d7d37d0279c7b9db1ebdd3d095d2b13933280dd509564c2e083d"
                 },
                 "advanced.md": {
                     "glossary_hash": "9affbdadb21e8f9b35810e3efb366c0b3ec383c91b9e74bef7fea334656ae9ab",
                     "prompt_version": "1",
-                    "source_hash": "783d8eba603dd12cb97f442c28690a576a122744ddf8657d8c9292676044e7bc",
-                    "translation_hash": "1a6157e710094537f11824ad397dae73991b0998de27827ea278052f54de46a5"
+                    "source_hash": "7579b51386687987b537b3c7f7597a1ae35e1e4f35559e263bd9cee5cdbfd057",
+                    "translation_hash": "47f0103d5b43bf510d70e42d8f9ac599a757586206cdeb1e9cb46eeca11d47dc"
                 },
                 "advanced/activedirectory/activedirectory.md": {
                     "glossary_hash": "9affbdadb21e8f9b35810e3efb366c0b3ec383c91b9e74bef7fea334656ae9ab",
@@ -293,8 +299,8 @@
                 "monitoring/edr_monitoring.md": {
                     "glossary_hash": "9affbdadb21e8f9b35810e3efb366c0b3ec383c91b9e74bef7fea334656ae9ab",
                     "prompt_version": "1",
-                    "source_hash": "770abf1f8b64c13e5fc5e9506fe392270c8b07e737e3ae251a2968405ecd6285",
-                    "translation_hash": "c17ad6f9bb3835e2f734482919fa9ca9073875cfab87452d8d785eee97ed6cc5"
+                    "source_hash": "2652a5ca1e063f2b4e587471ecae872ca2073757654754f86bd7944381c511b5",
+                    "translation_hash": "f43f1543bcbd0d33ee11e0c9f547102d7869ab5c7cbc4230fd283d7585db4fb3"
                 },
                 "monitoring/insights.md": {
                     "glossary_hash": "9affbdadb21e8f9b35810e3efb366c0b3ec383c91b9e74bef7fea334656ae9ab",
@@ -305,14 +311,20 @@
                 "monitoring/monitoring.md": {
                     "glossary_hash": "9affbdadb21e8f9b35810e3efb366c0b3ec383c91b9e74bef7fea334656ae9ab",
                     "prompt_version": "1",
-                    "source_hash": "af38aa84b5fb2ceada35665727dda7a715042c051a66d46ac2279a24ef2f165f",
-                    "translation_hash": "45cdfac1cb8c9ccc4a8a682ef1913568cc7ff221f5f7eee38210fcafb4b0c26a"
+                    "source_hash": "d7d04299ee4e48005f2baaec23cd0bb996933cfa5b5c7de38f59990dbfa722c1",
+                    "translation_hash": "1e4724a211882d61800321377c96c441d060b29bb211baaee0977b5bc54c775c"
                 },
                 "monitoring/postures.md": {
                     "glossary_hash": "9affbdadb21e8f9b35810e3efb366c0b3ec383c91b9e74bef7fea334656ae9ab",
                     "prompt_version": "1",
                     "source_hash": "ec4f37783bc866ddbe1d4f0aef83ed116053f549a090c2719b65a1eeb6dcec4f",
                     "translation_hash": "6883ba29bd31c787a558b3028d857f74c50e3282e17b2766e2cbf5a681122539"
+                },
+                "monitoring_overview.md": {
+                    "glossary_hash": "9affbdadb21e8f9b35810e3efb366c0b3ec383c91b9e74bef7fea334656ae9ab",
+                    "prompt_version": "1",
+                    "source_hash": "d5825fe92b555558c90f5ce62296187450aeedcf817f1b1ef76a9df527821b86",
+                    "translation_hash": "2f00f2df2d762824857abd32e54b587a0f6ee08adbba35f7a273023ec6608bcf"
                 },
                 "nativenetworks.md": {
                     "glossary_hash": "9affbdadb21e8f9b35810e3efb366c0b3ec383c91b9e74bef7fea334656ae9ab",
@@ -483,7 +495,7 @@
         }
     },
     "source": {
-        "commit": "fcf0117b9f64067dec5fdf9b0f8028715bfdf1b2",
+        "commit": "d81942814aaef2591bbc4c91c8361180a100b7dd",
         "path": "apps/docs",
         "repository": "JimberSoftware/jimberfw_signalserver"
     },

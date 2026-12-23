@@ -1,5 +1,7 @@
 # ![](../images/menu/menu_monitoring.png ':size=25') Monitoring
 
+Monitor network activity, inspect packets, review web filtering events, and track application authentication to gain insight into network security and user activity.
+
 <!-- tabs:start -->
 
 ### **Activity**
