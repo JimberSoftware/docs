@@ -1,15 +1,8 @@
 <!-- docs/_sidebar.md -->
 
-<details>
-<summary  style="color:darkblue;">
-  <strong>JIMBER SASE Platform</strong>
-</summary>
-
 - [Getting Started](./gettingstarted/index)
 - [Best Practices](./advanced/bestpractices/bestpractices)
 - [Important Settings](./gettingstarted/setting.md)
-
-</details>
 
 <details>
 <summary data-page="#/company">

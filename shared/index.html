@@ -1,0 +1,339 @@
+<!-- index.html -->
+
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+        <meta name="viewport" content="width=device-width,initial-scale=1" />
+        <meta charset="UTF-8" />
+        <meta property="csp-nonce" nonce="NGINX_CSP_NONCE" content="NGINX_CSP_NONCE" />
+        <link
+            nonce="NGINX_CSP_NONCE"
+            rel="stylesheet"
+            href="//cdn.jsdelivr.net/npm/docsify@5.1.0/dist/themes/core.min.css"
+        />
+        <link
+            nonce="NGINX_CSP_NONCE"
+            rel="stylesheet"
+            href="//cdn.jsdelivr.net/npm/docsify@5.1.0/dist/themes/addons/vue.min.css"
+        />
+        <link nonce="NGINX_CSP_NONCE" rel="stylesheet" href="/docs/article.css" />
+        <title>Jimber SASE Platform - Documentation</title>
+        <link nonce="NGINX_CSP_NONCE" rel="stylesheet" href="/docs/home.css" />
+    </head>
+    <body>
+        <svg aria-hidden="true" width="0" height="0" style="position: absolute">
+            <defs>
+                <symbol id="jd-right" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7" /></symbol>
+                <symbol id="jd-next" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6" /></symbol>
+                <symbol id="jd-external" viewBox="0 0 24 24"><path d="M6 18 18 6H7m11 0v11" /></symbol>
+                <symbol id="jd-doc" viewBox="0 0 24 24">
+                    <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        d="M19.5 14.25v-2.625a3.375 3.375 0 0 0-3.375-3.375h-1.5A1.125 1.125 0 0 1 13.5 7.125v-1.5a3.375 3.375 0 0 0-3.375-3.375H8.25m0 12.75h7.5m-7.5 3H12M10.5 2.25H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 0 0-9-9Z"
+                    ></path>
+                </symbol>
+                <symbol id="jd-clock" viewBox="0 0 24 24">
+                    <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        d="M12 6v6h4.5m4.5 0a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z"
+                    ></path>
+                </symbol>
+                <symbol id="jd-node" viewBox="-20 -20 40 40">
+                    <circle r="16" fill="#4bebef" opacity=".1" />
+                    <circle r="8" fill="#48e3ef" opacity=".28" />
+                    <circle r="3.3" fill="#a5faff" />
+                </symbol>
+            </defs>
+        </svg>
+        <header class="docs-header">
+            <div class="wrap bar">
+                <a class="brand" href="#/" aria-label="Jimber Docs home"
+                    ><img src="/docs/images/home/logo.svg" alt="Jimber" width="190" height="42" /><span>Docs</span></a
+                >
+                <nav class="links" aria-label="Documentation">
+                    <button type="button" data-guides="">All guides</button>
+                    <a href="/api/docs" target="_blank" rel="noopener"
+                        >API reference <svg class="icon" aria-hidden="true"><use href="#jd-external" /></svg
+                    ></a>
+                    <select id="docs-language" aria-label="Language" hidden></select>
+                    <a class="login" href="/login" target="_blank" rel="noopener"
+                        ><svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                            <circle cx="12" cy="7" r="4" />
+                            <path d="M4 21a8 8 0 0 1 16 0" /></svg
+                        >Log in</a
+                    >
+                    <a class="support" href="#/contact/index">Contact support</a>
+                    <button
+                        class="menu"
+                        type="button"
+                        aria-label="Toggle menu"
+                        aria-controls="jd-links"
+                        aria-expanded="false"
+                    >
+                        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M3 5h18M3 12h18M3 19h18" />
+                        </svg>
+                    </button>
+                </nav>
+            </div>
+            <nav id="jd-links" class="mobile" aria-label="Mobile menu" hidden>
+                <button type="button" data-guides="">All guides</button
+                ><a href="/api/docs" target="_blank" rel="noopener">API reference</a
+                ><a href="/login" target="_blank" rel="noopener">Log in</a><a href="#/contact/index">Contact support</a>
+            </nav>
+            <div class="article-bar">
+                <nav aria-label="Breadcrumb" class="breadcrumbs"></nav>
+                <div id="article-search"></div>
+            </div>
+        </header>
+        <div id="docs-home" role="main" hidden>
+            <section class="launch" aria-label="Search">
+                <svg class="map" viewBox="0 0 1000 355" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                    <image href="/docs/images/home/map.svg" x="-110" y="-210" width="1220" height="756.4" />
+                    <g fill="none" stroke="#48e3ef" stroke-opacity=".58" stroke-width="1.6">
+                        <path
+                            d="M-25 51Q116 23 201 189Q249 32 430 84M-21 260Q84 206 201 189Q65 139 37 37M201 189Q242 196 344 298"
+                        />
+                        <path
+                            d="M1072 291Q890 67 801 104Q688 24 597 123M801 104Q909 7 1032 50M801 104Q856 203 944 234Q991 180 1040 211M801 104Q749 129 733 228"
+                        />
+                        <path
+                            d="M-24 25Q161 35 191 80Q173 106 201 189M191 80Q255 11 395 25M944 234Q827 193 733 228Q687 251 702 312"
+                            stroke-opacity=".42"
+                        />
+                    </g>
+                    <g fill="none" stroke="#48e3ef" stroke-width="1.3">
+                        <circle cx="801" cy="104" r="28" opacity=".3" />
+                        <circle cx="801" cy="104" r="43" opacity=".21" />
+                        <circle cx="201" cy="189" r="27" opacity=".3" />
+                    </g>
+                    <use href="#jd-node" x="181" y="169" width="40" height="40" />
+                    <use href="#jd-node" x="171" y="60" width="40" height="40" />
+                    <use href="#jd-node" x="17" y="17" width="40" height="40" />
+                    <use href="#jd-node" x="924" y="214" width="40" height="40" />
+                    <use href="#jd-node" x="713" y="208" width="40" height="40" />
+                    <use href="#jd-node" x="781" y="84" width="40" height="40" />
+                </svg>
+                <div class="tint"></div>
+                <h1>How can we <span>help?</span></h1>
+                <p>Search the Jimber SASE knowledge base</p>
+                <div id="home-search"></div>
+            </section>
+            <div class="wrap collections">
+                <div class="topics" aria-label="Documentation topics">
+                    <button class="topic" type="button" data-guides="gettingstarted/ advanced/bestpractices/">
+                        <img class="art" src="/docs/images/home/settings.svg" alt="" />
+                        <strong
+                            >Getting started <svg class="icon" aria-hidden="true"><use href="#jd-right" /></svg
+                        ></strong>
+                    </button>
+                    <button
+                        class="topic"
+                        type="button"
+                        data-guides="company/ devices/ advanced/entraid/ advanced/activedirectory/"
+                    >
+                        <img class="art" src="/docs/images/home/laptop.svg" alt="" />
+                        <strong
+                            >Users &amp; devices <svg class="icon" aria-hidden="true"><use href="#jd-right" /></svg
+                        ></strong>
+                    </button>
+                    <button
+                        class="topic"
+                        type="button"
+                        data-guides="nativenetworks devices/networkcontrollers/ advanced/networkcontrollerssetup/ advanced/dockernetworkcontroller/"
+                    >
+                        <img class="art" src="/docs/images/home/network.svg" alt="" />
+                        <strong
+                            >Networking <svg class="icon" aria-hidden="true"><use href="#jd-right" /></svg
+                        ></strong>
+                    </button>
+                    <button class="topic" type="button" data-guides="security rules/ monitoring/">
+                        <img class="art" src="/docs/images/home/shield.svg" alt="" />
+                        <strong
+                            >Security <svg class="icon" aria-hidden="true"><use href="#jd-right" /></svg
+                        ></strong>
+                    </button>
+                </div>
+                <div class="reading">
+                    <section>
+                        <h2>Essential guides</h2>
+                        <a href="#/gettingstarted/index" class="row"
+                            ><svg class="icon" aria-hidden="true"><use href="#jd-doc" /></svg
+                            ><span>Set up your first company</span
+                            ><svg class="icon end" aria-hidden="true"><use href="#jd-next" /></svg></a
+                        ><a href="#/devices/userdevices/userdevices" class="row"
+                            ><svg class="icon" aria-hidden="true"><use href="#jd-doc" /></svg
+                            ><span>Install the Jimber SASE client</span
+                            ><svg class="icon end" aria-hidden="true"><use href="#jd-next" /></svg></a
+                        ><a href="#/advanced/networkcontrollerssetup/SettingUpServer" class="row"
+                            ><svg class="icon" aria-hidden="true"><use href="#jd-doc" /></svg
+                            ><span>Install a Network Controller</span
+                            ><svg class="icon end" aria-hidden="true"><use href="#jd-next" /></svg></a
+                        ><a href="#/rules/firewall-policies/firewall-policies" class="row"
+                            ><svg class="icon" aria-hidden="true"><use href="#jd-doc" /></svg
+                            ><span>Create a firewall policy</span
+                            ><svg class="icon end" aria-hidden="true"><use href="#jd-next" /></svg
+                        ></a>
+                    </section>
+                    <section id="recent-guides">
+                        <h2>Recently updated</h2>
+                        <a href="#/company/domains/domains" class="row"
+                            ><svg class="icon" aria-hidden="true"><use href="#jd-clock" /></svg
+                            ><span>Verify a domain with DNS</span
+                            ><svg class="icon end" aria-hidden="true"><use href="#jd-next" /></svg></a
+                        ><a href="#/rules/app-authentication/app-authentication" class="row"
+                            ><svg class="icon" aria-hidden="true"><use href="#jd-clock" /></svg
+                            ><span>Set up SAML and OIDC authentication</span
+                            ><svg class="icon end" aria-hidden="true"><use href="#jd-next" /></svg></a
+                        ><a href="#/company/integrations/integrations" class="row"
+                            ><svg class="icon" aria-hidden="true"><use href="#jd-clock" /></svg
+                            ><span>Sync users with Microsoft Entra ID</span
+                            ><svg class="icon end" aria-hidden="true"><use href="#jd-next" /></svg></a
+                        ><a href="#/advanced/entraid/windows-autologin" class="row"
+                            ><svg class="icon" aria-hidden="true"><use href="#jd-clock" /></svg
+                            ><span>Enable Windows auto-login</span
+                            ><svg class="icon end" aria-hidden="true"><use href="#jd-next" /></svg
+                        ></a>
+                    </section>
+                </div>
+                <footer>
+                    <span data-section="sase-platform"><a href="/">SASE Platform</a></span>
+                    <span data-section="terms-and-conditions">
+                        <a href="/docs/terms/jimbertermsandconditions0824.pdf">Terms and conditions</a>
+                    </span>
+                </footer>
+            </div>
+        </div>
+        <dialog id="guides" aria-labelledby="guides-title">
+            <form method="dialog"><button aria-label="Close guides" autofocus>×</button></form>
+            <h2 id="guides-title">All guides</h2>
+            <nav aria-label="Guides"></nav>
+        </dialog>
+        <template id="article-tools">
+            <div class="article-tools">
+                <time hidden></time>
+                <button type="button" class="share" aria-label="Share" title="Share">
+                    <img src="/docs/images/signal/share.svg" alt="" width="20" height="20" />
+                </button>
+                <button type="button" class="download" aria-label="Download PDF" title="Download PDF">
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M14 2H5a1 1 0 0 0-1 1v18a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1V8l-6-6Zm0 0v6h6" />
+                        <path stroke="#2c9ea0" d="M12 10v8m-3.5-3.5L12 18l3.5-3.5" />
+                    </svg>
+                </button>
+                <span role="status"></span>
+            </div>
+        </template>
+        <div id="app"></div>
+        <script>
+            window.$docsify = {
+                search: { namespace: 'jimber-docs-v2', placeholder: 'Search documentation' },
+                loadSidebar: true,
+                'flexible-alerts': {
+                    style: 'flat',
+                },
+                alias: {
+                    '/.*/_sidebar.md': '_sidebar.md',
+                },
+                basePath: '/docs/',
+                plugins: [
+                    function (hook, vm) {
+                        // Docsify returns raw headings and clips snippets before highlighting matches.
+                        // Clean the whole text so a <mark> cannot split a Markdown delimiter.
+                        function cleanSearchResultText(value) {
+                            return (
+                                value
+                                    .replace(/!\[[^\]]*\]\([^)]*\)/g, '')
+                                    .replace(/\[([^\]]+)\]\([^)]*\)/g, '$1')
+                                    .replace(/\[!([a-z]+)\]/gi, '$1:')
+                                    .replace(/<[^>]+>/g, '')
+                                    .replace(/&nbsp;/gi, ' ')
+                                    // Docsify may cut off an image path before the extension is complete.
+                                    .replace(
+                                        /(?:[\w-]+_[\w-]+\s+)?(?:\.\.?\/)+(?:images|screenshots)\/[\w@./-]*\.\.\.$/gi,
+                                        '...'
+                                    )
+                                    .replace(/\b[\w-]+_[\w-]+\.(?:p|pn|j|jp|jpe|sv|web)\.\.\.$/i, '...')
+                                    .replace(/(?:[\w-]+_[\w-]+\s+)?[\w@./-]+\.(?:png|jpe?g|gif|svg|webp)\b/gi, '')
+                                    .replace(/:size=[\d%x]*/gi, '')
+                                    .replace(/[\w@./-]+\.md\b/gi, '')
+                                    .replace(/(?:\.{1,2}\/|\/\.\/)[\w@./-]+/g, '')
+                                    .replace(/(\*\*|__|`)/g, '')
+                                    // A snippet can start or end partway through a callout or image option.
+                                    .replace(/^\.\.\.(?:!?[a-z]*\]|(?:size|ize|ze|e)?=\d+)\s*/i, '...')
+                                    .replace(/(?:\[![a-z]*|:s|:si|:siz|:size)\.\.\.$/i, '...')
+                                    .replace(/\s+/g, ' ')
+                                    .trim()
+                            );
+                        }
+                        function cleanSearchResult(element) {
+                            const raw = element.textContent;
+                            const text = cleanSearchResultText(raw);
+                            if (text === raw) {
+                                return;
+                            }
+
+                            const fragment = document.createDocumentFragment();
+                            let offset = 0;
+                            for (const mark of element.querySelectorAll('mark')) {
+                                const match = mark.textContent;
+                                const index = text.indexOf(match, offset);
+                                if (index !== -1 && match) {
+                                    fragment.append(text.slice(offset, index), mark);
+                                    offset = index + match.length;
+                                }
+                            }
+                            fragment.append(text.slice(offset));
+                            element.replaceChildren(fragment);
+                        }
+                        function cleanSearchResults() {
+                            document.querySelectorAll('.search .matching-post').forEach(function (post) {
+                                post.querySelector('a')?.removeAttribute('title');
+                                post.querySelectorAll('.title, .content').forEach(cleanSearchResult);
+                            });
+                        }
+                        hook.ready(function () {
+                            const input = document.querySelector('.search input');
+                            if (input) {
+                                input.setAttribute('aria-label', docsLabel('Search text'));
+                            }
+                            const results = document.querySelector('.search .results-panel');
+                            if (results) {
+                                cleanSearchResults();
+                                new MutationObserver(cleanSearchResults).observe(results, { childList: true });
+                            }
+                        });
+                        hook.afterEach(function (html, next) {
+                            // Scroll to top
+                            document.documentElement.scrollTop = 0;
+                            document.body.scrollTop = 0;
+                            next(html);
+                        });
+                    },
+                ],
+            };
+        </script>
+        <!-- docs-localization -->
+        <script nonce="NGINX_CSP_NONCE" src="https://cdn.jsdelivr.net/npm/docsify@5.1.0/dist/docsify.min.js"></script>
+        <script
+            nonce="NGINX_CSP_NONCE"
+            src="https://cdn.jsdelivr.net/npm/docsify-copy-code@3.0.2/dist/docsify-copy-code.min.js"
+        ></script>
+        <script
+            nonce="NGINX_CSP_NONCE"
+            src="https://cdn.jsdelivr.net/npm/docsify-plugin-flexible-alerts@1.3.0/dist/docsify-plugin-flexible-alerts.min.js"
+        ></script>
+        <script
+            nonce="NGINX_CSP_NONCE"
+            src="https://cdn.jsdelivr.net/npm/docsify@5.1.0/dist/plugins/search.min.js"
+        ></script>
+        <script
+            nonce="NGINX_CSP_NONCE"
+            src="https://cdn.jsdelivr.net/npm/docsify-tabs@1.6.3/dist/docsify-tabs.min.js"
+        ></script>
+        <script nonce="NGINX_CSP_NONCE" src="/docs/docs.js"></script>
+    </body>
+</html>

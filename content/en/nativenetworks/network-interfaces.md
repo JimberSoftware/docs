@@ -14,7 +14,7 @@ The table includes the interface description, WAN or LAN role, port, network con
 
 Use the search box to enter keywords and filter the Network Interfaces list.
 
-Next to the search box, there is a filter icon ![](../../images/icons/icon_filter.png ':size=20'). When clicked, it reveals advanced filtering options where you can define additional conditions based on the following three elements:
+Next to the search box, there is a filter icon ![](../images/icons/icon_filter.png ':size=20'). When clicked, it reveals advanced filtering options where you can define additional conditions based on the following three elements:
 
 - **Property**: A dropdown menu where you choose the field to filter on.
 - **Match type**: A dropdown that allows you to select how to match the value (`is`, `contains`, or `is not`).
@@ -22,14 +22,14 @@ Next to the search box, there is a filter icon ![](../../images/icons/icon_filte
 
 ![filter_native_networks.png](./screenshots/filter_native_networks.png ':size=500')
 
-To add multiple filters you can press the filter icon ![](../../images/icons/icon_filter.png ':size=20') again and then press the `+` button.
+To add multiple filters you can press the filter icon ![](../images/icons/icon_filter.png ':size=20') again and then press the `+` button.
 
 Active filters appear at the top of the page:
 
 ![active_filters.png](./screenshots/active_filters.png ':size=700')
 
 > [!TIP]
-> You can refresh the list of users by pressing the refresh icon ![](../../images/icons/icon_reload.png ':size=20') at the top of the page.
+> You can refresh the list of users by pressing the refresh icon ![](../images/icons/icon_reload.png ':size=20') at the top of the page.
 
 
 ### Create a Network Interface
@@ -65,7 +65,7 @@ On the *Create Network Interface* page, complete the *Interface* section:
 
 ### Update a Network Interface
 
- Network Interfaces can be edited by clicking on the edit icon ![](../../images/icons/icon_edit.png ':size=20') in their row.
+ Network Interfaces can be edited by clicking on the edit icon ![](../images/icons/icon_edit.png ':size=20') in their row.
 
 ![edit-network-interfaces.png](./screenshots/edit-network-interfaces.png ':size=600')
 
@@ -77,7 +77,7 @@ All options are the same as when creating a Network Interface.
 
 ### Delete a Network Interface
 
-Network Interfaces can be deleted by clicking on the delete icon ![](../../images/icons/icon_delete.png ':size=20') in their row.
+Network Interfaces can be deleted by clicking on the delete icon ![](../images/icons/icon_delete.png ':size=20') in their row.
 
 You will receive a warning before the user is permanently deleted:
 

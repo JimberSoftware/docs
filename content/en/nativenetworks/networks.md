@@ -27,7 +27,7 @@ Next to the search box, there is a filter icon. When clicked, it reveals advance
 ![networks-filter.png](./screenshots/networks-filter.png ':size=500')
 
 > [!TIP]
-> You can refresh the list of users by pressing the refresh icon ![](../../images/icons/icon_reload.png ':size=20') at the top of the page
+> You can refresh the list of users by pressing the refresh icon ![](../images/icons/icon_reload.png ':size=20') at the top of the page
 
 ## Routed Networks
 
@@ -83,7 +83,7 @@ In the *Create Routed Network* window, complete the fields:
 
 #### Edit a Routed Native Network
 
-Routed Native Networks can be edited by clicking on the edit icon ![](../../images/icons/icon_edit.png ':size=20') in their row.
+Routed Native Networks can be edited by clicking on the edit icon ![](../images/icons/icon_edit.png ':size=20') in their row.
 
 ![edit_routed_native_network.png](./screenshots/edit_routed_native_network.png ':size=600')
 
@@ -98,7 +98,7 @@ All options are the same as when creating a Routed Native Network.
 
 #### Delete a Routed Native Network
 
- Routed Native Networks can be deleted by clicking on the delete icon ![](../../images/icons/icon_delete.png ':size=20') in their row.
+ Routed Native Networks can be deleted by clicking on the delete icon ![](../images/icons/icon_delete.png ':size=20') in their row.
 
 
  > [!WARNING]
@@ -115,7 +115,7 @@ Direct native networks are attached to a network interface and provide the base 
 #### Edit a Direct Native Network
 
 
-Direct Native Networks can be edited by clicking on the edit icon ![](../../images/icons/icon_edit.png ':size=20') in their row.
+Direct Native Networks can be edited by clicking on the edit icon ![](../images/icons/icon_edit.png ':size=20') in their row.
 
 ![edit-network.png](./screenshots/edit-network.png ':size=600')
 

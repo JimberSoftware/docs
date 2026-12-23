@@ -18,7 +18,7 @@
 - [Postures](./monitoring/postures.md)  
 Posture events are telemetry records or system notifications that indicate a change in the overall security state (security posture).
 
-- [EDR](./monitoring/edr.md)    
+- [EDR](./monitoring/edr_monitoring.md)<br />
 Continuously monitors endpoint activity to detect suspicious behavior, identify potential security threats, and enable rapid investigation and response to security incidents. 
 
 

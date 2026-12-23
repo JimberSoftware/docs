@@ -55,7 +55,7 @@ Here you have to choose between Generation 1 or Generation 2. If you are not sur
 
 > [!Warning]
 > After installation you have to restart the server and you could face this error message:
->![cdrom_mount_failed.png](cdrom_mount_failed.png ':size=500')
+>![cdrom_mount_failed.png](./screenshots/cdrom_mount_failed.png ':size=500')
 
 
 

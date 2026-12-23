@@ -1,6 +1,8 @@
+File: nativenetworks/networks.md
+
 # ![native_networks](../images/menu/menu_nativenetworks.png ':size=25') Réseaux
 
-Utilisez la page *Réseaux* pour afficher les réseaux existants et gérer les réseaux natifs directs et routés.
+Utilisez la page *Réseaux* pour consulter les réseaux existants et gérer les réseaux natifs directs et routés.
 
 ### Liste des réseaux
 
@@ -11,23 +13,23 @@ La liste *Réseaux* affiche le nom, le contrôleur réseau, l’adresse réseau,
 
 ### Filtrer les réseaux
 
-Vous pouvez rechercher des réseaux dans la liste à l’aide du champ de recherche situé en haut de la page. Cela vous permet de trouver et de gérer rapidement le réseau recherché.
+Vous pouvez rechercher dans la liste des réseaux à l’aide du champ de recherche situé en haut de la page. Cela vous permet de trouver et de gérer rapidement le réseau recherché.
 
-Utilisez le champ de recherche pour saisir des mots-clés et filtrer la liste des réseaux.
+Saisissez des mots-clés dans le champ de recherche pour filtrer la liste des réseaux.
 
 À côté du champ de recherche se trouve une icône de filtre. Lorsque vous cliquez dessus, des options de filtrage avancées s’affichent. Vous pouvez alors définir des conditions supplémentaires en fonction des trois éléments suivants :
 
-- **Propriété** : menu déroulant dans lequel vous choisissez le champ sur lequel appliquer le filtre.
-- **Type de correspondance** : menu déroulant qui vous permet de choisir comment faire correspondre la valeur (`is`, `contains` ou `is not`).
+- **Propriété** : un menu déroulant dans lequel vous choisissez le champ sur lequel appliquer le filtre.
+- **Type de correspondance** : un menu déroulant qui vous permet de choisir comment comparer la valeur (`is`, `contains` ou `is not`).
 - **Valeur** : saisissez ou sélectionnez la valeur à rechercher, selon la propriété sélectionnée.
 
 
-<!-- You can use the search field, filter button, refresh button, and pagination controls to find the network you need. -->
+<!-- Vous pouvez utiliser le champ de recherche, le bouton de filtre, le bouton d’actualisation et les commandes de pagination pour trouver le réseau dont vous avez besoin. -->
 
 ![networks-filter.png](./screenshots/networks-filter.png ':size=500')
 
 > [!TIP]
-> Vous pouvez actualiser la liste des utilisateurs en cliquant sur l’icône d’actualisation ![](../../images/icons/icon_reload.png ':size=20') en haut de la page.
+> Vous pouvez actualiser la liste des utilisateurs en cliquant sur l’icône d’actualisation ![](../images/icons/icon_reload.png ':size=20') en haut de la page
 
 ## Réseaux routés
 
@@ -40,7 +42,7 @@ Choisissez le type de réseau à créer : **natif** ou **virtuel**.
 
 
 >[!NOTE]
->Utilisez cette option lorsque le réseau que vous souhaitez ajouter est accessible par l’intermédiaire d’un réseau natif direct existant.
+>Utilisez cette option lorsque le réseau que vous souhaitez ajouter est accessible via un réseau natif direct existant.
 
 ![create-routed-network.png](./screenshots/create-routed-network.png ':size=350')
 
@@ -51,13 +53,13 @@ Choisissez le type de réseau à créer : **natif** ou **virtuel**.
  - **Contrôleur réseau** : sélectionnez le contrôleur qui gérera le réseau.
  - **Réseau natif (direct)** : sélectionnez le réseau natif directement connecté qui fournit l’accès à ce réseau routé.
  - **Adresse réseau (CIDR)** : saisissez l’adresse du réseau routé au format CIDR.
- - **Saut suivant** : saisissez l’adresse IP de la passerelle menant au réseau routé.
+ - **Saut suivant** : saisissez l’adresse IP de la passerelle qui mène au réseau routé.
 
 > [!IMPORTANT]
-> L’adresse du *saut suivant* doit être accessible par l’intermédiaire du *réseau natif (direct)* sélectionné.
+> L’adresse du *saut suivant* doit être accessible via le *réseau natif (direct)* sélectionné.
 
 > [!WARNING]
-> Assurez-vous que l’adresse réseau et le saut suivant sont conformes à votre configuration de routage existante afin d’éviter les problèmes de connectivité.
+> Assurez-vous que l’adresse réseau et le saut suivant correspondent à votre conception de routage existante afin d’éviter les problèmes de connectivité.
 
 
 ### **Créer un réseau virtuel routé**
@@ -83,52 +85,52 @@ Dans la fenêtre *Créer un réseau routé*, renseignez les champs :
 
 #### Modifier un réseau natif routé
 
-Vous pouvez modifier les réseaux natifs routés en cliquant sur l’icône de modification ![](../../images/icons/icon_edit.png ':size=20') dans leur ligne.
+Vous pouvez modifier les réseaux natifs routés en cliquant sur l’icône de modification ![](../images/icons/icon_edit.png ':size=20') dans leur ligne.
 
 ![edit_routed_native_network.png](./screenshots/edit_routed_native_network.png ':size=600')
 
 Toutes les options sont les mêmes que lors de la création d’un réseau natif routé.
 
 
-<!-- 1. Open *Networks*.
-2. Find the routed native network in the table.
-3. Click the edit icon in the *Actions* column.
-4. Update the same fields that are available in the create window.
-5. Save your changes. -->
+<!-- 1. Ouvrez *Réseaux*.
+2. Recherchez le réseau natif routé dans le tableau.
+3. Cliquez sur l’icône de modification dans la colonne *Actions*.
+4. Modifiez les mêmes champs que ceux disponibles dans la fenêtre de création.
+5. Enregistrez vos modifications. -->
 
 #### Supprimer un réseau natif routé
 
-Vous pouvez supprimer les réseaux natifs routés en cliquant sur l’icône de suppression ![](../../images/icons/icon_delete.png ':size=20') dans leur ligne.
+ Vous pouvez supprimer les réseaux natifs routés en cliquant sur l’icône de suppression ![](../images/icons/icon_delete.png ':size=20') dans leur ligne.
 
 
  > [!WARNING]
 > Cette opération est irréversible.
  
- Un avertissement s’affichera avant la suppression définitive du réseau :
+ Un avertissement s’affiche avant la suppression définitive du réseau :
 
   ![deleting_routed_network.png](./screenshots/deleting_routed_network.png ':size=300')
 
 ### Réseaux natifs directs
 
-Les réseaux natifs directs sont rattachés à une interface réseau et fournissent la connectivité de base que les réseaux natifs routés peuvent utiliser.
+Les réseaux natifs directs sont rattachés à une interface réseau et fournissent la connectivité de base que peuvent utiliser les réseaux natifs routés.
 
 #### Modifier un réseau natif direct
 
 
-Vous pouvez modifier les réseaux natifs directs en cliquant sur l’icône de modification ![](../../images/icons/icon_edit.png ':size=20') dans leur ligne.
+Vous pouvez modifier les réseaux natifs directs en cliquant sur l’icône de modification ![](../images/icons/icon_edit.png ':size=20') dans leur ligne.
 
 ![edit-network.png](./screenshots/edit-network.png ':size=600')
 
 Vous pouvez modifier le nom du réseau natif direct. 
 
-<!-- 1. Open *Networks*.
-2. Find the direct native network in the table.
-3. Click the edit icon in the *Actions* column.
-4. If the direct native network is a *LAN* network, enable or disable internet access using the *Allow Internet* toggle.
-5. Save your changes. -->
+<!-- 1. Ouvrez *Réseaux*.
+2. Recherchez le réseau natif direct dans le tableau.
+3. Cliquez sur l’icône de modification dans la colonne *Actions*.
+4. Si le réseau natif direct est un réseau *LAN*, activez ou désactivez l’accès à Internet à l’aide de l’interrupteur *Autoriser Internet*.
+5. Enregistrez vos modifications. -->
 
 > [!NOTE]
-> Si le réseau natif direct est un réseau *LAN*, vous pouvez gérer l’accès à Internet à l’aide du bouton bascule *Autoriser Internet*. Ce bouton n’apparaît pas pour les réseaux natifs directs *WAN*.
+> Si le réseau natif direct est un réseau *LAN*, vous pouvez gérer l’accès à Internet à l’aide de l’interrupteur *Autoriser Internet*. Cet interrupteur n’apparaît pas pour les réseaux natifs directs *WAN*.
 
 #### Supprimer un réseau natif direct
 
@@ -136,4 +138,4 @@ Pour supprimer un réseau natif direct, supprimez l’interface réseau correspo
 
 ## Résumé
 
-Utilisez la page *Réseaux* pour gérer les segments de réseau logiques que le contrôleur réseau doit acheminer et maintenir, y compris les réseaux natifs **directs** et **routés**.
+Utilisez la page *Réseaux* pour gérer les segments logiques du réseau que le contrôleur réseau doit acheminer et maintenir, y compris les réseaux natifs **directs** et **routés**.

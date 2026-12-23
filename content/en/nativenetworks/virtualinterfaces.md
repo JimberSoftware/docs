@@ -36,7 +36,7 @@ A virtual interface is a software-based, logical network connection that acts as
 
 You can search the list of interfaces using the search box at the top of the page. This helps you quickly find and manage the interface you're looking for.
 
-Next to the search box, there is a filter icon ![](../../images/icons/icon_filter.png ':size=20'). When clicked, it reveals advanced filtering options where you can define additional conditions based on the following three elements:
+Next to the search box, there is a filter icon ![](../images/icons/icon_filter.png ':size=20'). When clicked, it reveals advanced filtering options where you can define additional conditions based on the following three elements:
 
 - **Property**: A dropdown menu where you choose the field to filter on.
 - **Match type**: A dropdown that allows you to select how to match the value (`is`, `contains`, or `is not`).
@@ -44,10 +44,10 @@ Next to the search box, there is a filter icon ![](../../images/icons/icon_filte
 
 ![filter_interface.png](./screenshots/filter_interface.png ':size=500')
 
-To add multiple filters you can press the filter icon ![](../../images/icons/icon_filter.png ':size=20') again and then press the `+` button.
+To add multiple filters you can press the filter icon ![](../images/icons/icon_filter.png ':size=20') again and then press the `+` button.
 
 > [!TIP]
-> You can refresh the list of interfaces by pressing the refresh icon ![](../../images/icons/icon_reload.png ':size=20') at the top of the page.
+> You can refresh the list of interfaces by pressing the refresh icon ![](../images/icons/icon_reload.png ':size=20') at the top of the page.
 
 ### Virtual Interface Details
 
@@ -64,7 +64,7 @@ The second tab opens a log file:
 
 ### Edit Virtual Interface
 
-A virtual interface can be edited by clicking on the edit icon ![](../../images/icons/icon_edit.png ':size=20') in its row.
+A virtual interface can be edited by clicking on the edit icon ![](../images/icons/icon_edit.png ':size=20') in its row.
 
 ![update_virtual_interface.png](./screenshots/update_virtual_interface.png ':size=500')
 

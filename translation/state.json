@@ -29,8 +29,8 @@
                 "_sidebar.md": {
                     "glossary_hash": "9affbdadb21e8f9b35810e3efb366c0b3ec383c91b9e74bef7fea334656ae9ab",
                     "prompt_version": "1",
-                    "source_hash": "1b759498feeabb49062378226827d9018b3f7786d5ac4413728d45ccaa7ff7eb",
-                    "translation_hash": "2ae15b63c0c6d7d37d0279c7b9db1ebdd3d095d2b13933280dd509564c2e083d"
+                    "source_hash": "6feedb4ad30461fd3355c05b57040b566c2261caab15f2a676eb8a257334a924",
+                    "translation_hash": "48864bbfbbc53ee6658e222cf54986cb42ca5a0c4d168c9985b3472d1fc4a25c"
                 },
                 "advanced.md": {
                     "glossary_hash": "9affbdadb21e8f9b35810e3efb366c0b3ec383c91b9e74bef7fea334656ae9ab",
@@ -95,8 +95,8 @@
                 "advanced/hypervisorinstallation/hypervisorinstallation.md": {
                     "glossary_hash": "9affbdadb21e8f9b35810e3efb366c0b3ec383c91b9e74bef7fea334656ae9ab",
                     "prompt_version": "1",
-                    "source_hash": "d70d8d4948b8032a6107daa0da3ed58234ac146bf3dc371c0c8b71560da5e0f7",
-                    "translation_hash": "92521d60ee35cf4ae537a9b916820c5caddbaacf072279a0553f495b7cf5509b"
+                    "source_hash": "3330e2224037a63301ff547f636115df475d7e765ba78c9f27ea3ca9c0b8d268",
+                    "translation_hash": "a078b27673e0ccd6520f840b3b17e471e307f273bc0c6d521fdfa22891b5e85d"
                 },
                 "advanced/logging/logging.md": {
                     "glossary_hash": "9affbdadb21e8f9b35810e3efb366c0b3ec383c91b9e74bef7fea334656ae9ab",
@@ -263,8 +263,8 @@
                 "devices/servers/servers.md": {
                     "glossary_hash": "9affbdadb21e8f9b35810e3efb366c0b3ec383c91b9e74bef7fea334656ae9ab",
                     "prompt_version": "1",
-                    "source_hash": "af5c38ed5115db2e14523353f831797cedcaa0e7257822e62f3e175601d1df01",
-                    "translation_hash": "9629251ab83c9a33f1fc821dd1aa6dae0a9e2650a6799dc1e77559a2d8004870"
+                    "source_hash": "4a23e8cda60fb8291805b08acd65533b3e17b82337a36411aa56b5fb11cbeecf",
+                    "translation_hash": "e15014a224ac24416fd9680f37a9ed4796c753e94151e006ee35a5af41cf8b50"
                 },
                 "devices/userdevices/userdevices.md": {
                     "glossary_hash": "9affbdadb21e8f9b35810e3efb366c0b3ec383c91b9e74bef7fea334656ae9ab",
@@ -323,8 +323,8 @@
                 "monitoring_overview.md": {
                     "glossary_hash": "9affbdadb21e8f9b35810e3efb366c0b3ec383c91b9e74bef7fea334656ae9ab",
                     "prompt_version": "1",
-                    "source_hash": "d5825fe92b555558c90f5ce62296187450aeedcf817f1b1ef76a9df527821b86",
-                    "translation_hash": "2f00f2df2d762824857abd32e54b587a0f6ee08adbba35f7a273023ec6608bcf"
+                    "source_hash": "db8c90c55618f1c0c7a4cbe643bb0600ce4a5fc2fa851cb9794247984b5bbba3",
+                    "translation_hash": "45e9a242cb98b5d81c048961e1c0d4e3abe315d5518043f0f2d1a09d48dbc5a9"
                 },
                 "nativenetworks.md": {
                     "glossary_hash": "9affbdadb21e8f9b35810e3efb366c0b3ec383c91b9e74bef7fea334656ae9ab",
@@ -347,20 +347,20 @@
                 "nativenetworks/network-interfaces.md": {
                     "glossary_hash": "9affbdadb21e8f9b35810e3efb366c0b3ec383c91b9e74bef7fea334656ae9ab",
                     "prompt_version": "1",
-                    "source_hash": "81af17bc8de09f596eeabc253f6ae8d3d622f167ceb56b35a0593ac15a88f3ee",
-                    "translation_hash": "af9cd7bd5d590c00d00448c90dc77bf43a2eb32c192fdc6e102693f238e5721d"
+                    "source_hash": "d55315f33f0605c88f940c481f69428501bf7ababdb7a7c3e36a7b18e5a25e90",
+                    "translation_hash": "da2ab388e4c71388cd9fa38f3cb14ccc5a67562a1bb7318575ba004e579d9758"
                 },
                 "nativenetworks/networks.md": {
                     "glossary_hash": "9affbdadb21e8f9b35810e3efb366c0b3ec383c91b9e74bef7fea334656ae9ab",
                     "prompt_version": "1",
-                    "source_hash": "49d882b1afda5e5b567a2e332c88c340c204e2ecd2ef8b253ce0ec3083d7e34c",
-                    "translation_hash": "0fb6d98c6f52a85fba1e049b137c7dd240f2a1b30da4cb47e3bf61f304ba34f7"
+                    "source_hash": "8c9a7533951db5a2f8970d3e270593895ddf6cfc6213b801f728a5e143d86dd4",
+                    "translation_hash": "0bb8a05dab272af257db353a22e932f75e1029977402509e64325cf9a862a6d4"
                 },
                 "nativenetworks/virtualinterfaces.md": {
                     "glossary_hash": "9affbdadb21e8f9b35810e3efb366c0b3ec383c91b9e74bef7fea334656ae9ab",
                     "prompt_version": "1",
-                    "source_hash": "f9dbd7faf065c0f2845e0dce48a564b27d033b9acead8a78f3c5fd549ca3caa4",
-                    "translation_hash": "0884c2cddb6c6567d6b11b94b7dc463a3666975f5d3d5fbd92d50a651a52575b"
+                    "source_hash": "6000f437b88cf79417acca602adc1b7fae1672562cfea7a396b2bcddb30e54b1",
+                    "translation_hash": "2fcd2a1b4be75d39594fd1184106f7ab0cceb0c05812a0cdcbe1ea1daf183d8f"
                 },
                 "nativenetworks/wan-load-balance.md": {
                     "glossary_hash": "9affbdadb21e8f9b35810e3efb366c0b3ec383c91b9e74bef7fea334656ae9ab",
@@ -495,7 +495,7 @@
         }
     },
     "source": {
-        "commit": "d81942814aaef2591bbc4c91c8361180a100b7dd",
+        "commit": "c2e00b230681bee162d251afd8819dfdf9e32971",
         "path": "apps/docs",
         "repository": "JimberSoftware/jimberfw_signalserver"
     },

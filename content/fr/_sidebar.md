@@ -1,15 +1,8 @@
 <!-- docs/_sidebar.md -->
 
-<details>
-<summary  style="color:darkblue;">
-  <strong>Plateforme Jimber SASE</strong>
-</summary>
-
-- [Premiers pas](./gettingstarted/index)
+- [Pour commencer](./gettingstarted/index)
 - [Bonnes pratiques](./advanced/bestpractices/bestpractices)
 - [Paramètres importants](./gettingstarted/setting.md)
-
-</details>
 
 <details>
 <summary data-page="#/company">
@@ -86,8 +79,8 @@
 - [Configuration personnalisée](./advanced/customconfiguration/customconfiguration)
 - [Active Directory](./advanced/activedirectory/activedirectory)
 <!-- - [Active Directory Integration](./advanced/ad_integration/ad_integration) -->
-- [Intégration de Microsoft Entra ID](./advanced/entraid/entraid)
-  - [Connexion automatique à Entra sous Windows](/advanced/entraid/windows-autologin.md)
+- [Intégration Microsoft Entra ID](./advanced/entraid/entraid)
+  - [Connexion automatique Windows Entra](/advanced/entraid/windows-autologin.md)
 - [Installation de l’hyperviseur](./advanced/hypervisorinstallation/hypervisorinstallation.md)
 - [Installation des contrôleurs réseau](./advanced/networkcontrollerssetup/SettingUpServer.md)
 <!-- - [Network Controller in Azure](./advanced/azure/azure.md) -->
@@ -107,7 +100,7 @@
 
 - [LAC DE DONNÉES](./monitoring/data_lake)
 - [SUPERVISION](./monitoring/monitoring)
-- [INFORMATIONS](./monitoring/insights.md)
+- [ANALYSES](./monitoring/insights.md)
 - [POSTURES](./monitoring/postures.md)
 - [EDR](./monitoring/edr_monitoring.md)
 

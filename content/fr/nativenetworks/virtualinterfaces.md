@@ -1,6 +1,6 @@
-# ![native_networks](../images/menu/menu_virtualinterfaces.png ':size=25') Interfaces virtuelles
+# ![réseaux_natifs](../images/menu/menu_virtualinterfaces.png ':size=25') Interfaces virtuelles
 
-Une interface virtuelle est une connexion réseau logique basée sur un logiciel, qui agit comme un point de terminaison distinct sans nécessiter son propre port matériel dédié.
+Une interface virtuelle est une connexion réseau logique basée sur un logiciel qui agit comme un point de terminaison distinct, sans nécessiter son propre port matériel physique dédié.
 
 ### Créer une interface virtuelle
 
@@ -14,15 +14,15 @@ Une interface virtuelle est une connexion réseau logique basée sur un logiciel
 - **Sécurité**
     - Choisissez les paramètres IKE. Pour le moment, vous ne pouvez choisir que IKEv2.
     - Choisissez une proposition IKE.
-    - Choisissez une méthode d’authentification : clé prépartagée ou basée sur un certificat.
+    - Choisissez le mode d’authentification : clé prépartagée ou certificat.
     - Recherchez des propositions ESP ou saisissez une proposition personnalisée (obligatoire).
 - **Authentification**
-    - Si l’authentification utilise une clé prépartagée :
+    - Si le mode d’authentification est « Clé prépartagée » :
         ![authentication_pre-shared.png ](./screenshots/authentication_pre-shared.png ':size=500')
         - Saisissez l’ID local et l’ID distant.
         - Saisissez la clé prépartagée (obligatoire).
         
-    - Si l’authentification est basée sur un certificat :
+    - Si le mode d’authentification est « Certificat » :
         ![authentication_certificate.png](./screenshots/authentication_certificate.png ':size=500')
         - Saisissez l’ID local.
         - Saisissez l’ID distant (obligatoire).
@@ -36,18 +36,18 @@ Une interface virtuelle est une connexion réseau logique basée sur un logiciel
 
 Vous pouvez rechercher dans la liste des interfaces à l’aide du champ de recherche en haut de la page. Cela vous permet de trouver et de gérer rapidement l’interface recherchée.
 
-À côté du champ de recherche se trouve une icône de filtre ![](../../images/icons/icon_filter.png ':size=20'). Cliquez dessus pour afficher les options de filtrage avancées, qui vous permettent de définir des conditions supplémentaires en fonction des trois éléments suivants :
+À côté du champ de recherche se trouve une icône de filtre ![](../images/icons/icon_filter.png ':size=20'). Lorsque vous cliquez dessus, des options de filtrage avancées s’affichent. Vous pouvez définir des conditions supplémentaires en fonction des trois éléments suivants :
 
-- **Propriété** : menu déroulant dans lequel vous choisissez le champ à filtrer.
+- **Propriété** : menu déroulant dans lequel vous choisissez le champ sur lequel appliquer le filtre.
 - **Type de correspondance** : menu déroulant qui vous permet de choisir comment faire correspondre la valeur (`is`, `contains` ou `is not`).
-- **Valeur** : saisissez ou sélectionnez la valeur à rechercher, selon la propriété choisie.
+- **Valeur** : saisissez ou sélectionnez la valeur à faire correspondre, selon la propriété choisie.
 
 ![filter_interface.png](./screenshots/filter_interface.png ':size=500')
 
-Pour ajouter plusieurs filtres, cliquez de nouveau sur l’icône de filtre ![](../../images/icons/icon_filter.png ':size=20'), puis cliquez sur le bouton `+`.
+Pour ajouter plusieurs filtres, cliquez de nouveau sur l’icône de filtre ![](../images/icons/icon_filter.png ':size=20'), puis cliquez sur le bouton `+`.
 
 > [!TIP]
-> Vous pouvez actualiser la liste des interfaces en cliquant sur l’icône d’actualisation ![](../../images/icons/icon_reload.png ':size=20') en haut de la page.
+> Vous pouvez actualiser la liste des interfaces en cliquant sur l’icône d’actualisation ![](../images/icons/icon_reload.png ':size=20') en haut de la page.
 
 ### Détails de l’interface virtuelle
 
@@ -64,12 +64,12 @@ Le deuxième onglet affiche un fichier journal :
 
 ### Modifier une interface virtuelle
 
-Vous pouvez modifier une interface virtuelle en cliquant sur l’icône de modification ![](../../images/icons/icon_edit.png ':size=20') dans sa ligne.
+Vous pouvez modifier une interface virtuelle en cliquant sur l’icône de modification ![](../images/icons/icon_edit.png ':size=20') dans sa ligne.
 
 ![update_virtual_interface.png](./screenshots/update_virtual_interface.png ':size=500')
 
 
-Toutes les options sont identiques à celles proposées lors de la création d’une interface virtuelle.
+Toutes les options sont identiques à celles disponibles lors de la création d’une interface virtuelle.
 
 ### Supprimer une interface virtuelle
 

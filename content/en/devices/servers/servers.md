@@ -155,7 +155,9 @@ To add multiple filters you can press the filter icon ![](../../images/icons/ico
 
 Tags are added while creating or editing the server.
 
-You can review the used **Tags** by pressing the`Tags`button at the top of the page. Here you can also delete any used tags by clicking on the delete icon ![](../../images/icons/icon_delete.png ':size=20') in their row.
+To review the tags in use, click the `Tags` button at the top of the page.
+
+To delete a tag, click the delete icon ![](../../images/icons/icon_delete.png ':size=20') in its row.
 
 ![tags.png](./screenshots/tags.png ':size=500')
 
