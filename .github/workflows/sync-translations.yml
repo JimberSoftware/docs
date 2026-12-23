@@ -24,6 +24,8 @@ jobs:
       - name: Check out documentation repository
         uses: actions/checkout@v6
         with:
+          # A manual sync must only publish generated files on top of main.
+          ref: main
           fetch-depth: 0
 
       - uses: actions/setup-python@v6
@@ -59,7 +61,9 @@ jobs:
           ssh-key: ${{ secrets.SIGNALSERVER_DEPLOY_KEY }}
           fetch-depth: 0
           persist-credentials: false
+          # Checkout inspects .gitmodules after removing the read-only SSH key.
           sparse-checkout: |
+            /.gitmodules
             /apps/docs/
             /packages/icons/src/*.svg
             /scripts/docs-last-updated.mjs
@@ -85,6 +89,8 @@ jobs:
         if: steps.source.outputs.sha != '' && hashFiles('.upstream/scripts/docs-last-updated.mjs') != ''
         working-directory: .upstream
         run: |
+          # Only current paths matter. Rename detection would fetch historical blobs over SSH.
+          git config --local diff.renames false
           node scripts/docs-last-updated.mjs
           mkdir -p apps/docs/images/signal
           cp packages/icons/src/*.svg apps/docs/images/signal/
