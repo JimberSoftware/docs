@@ -12,6 +12,16 @@ Devices will appear in the _User Devices_ list as soon as:
 > [!INFO]
 > If a device doesn't appear as expected after installation, ensure the device has an active internet connection, the user has logged in successfully, and consider restarting the client or the device.
 
+### Device enrollment
+
+Signing in adds a device to **User Devices**. Enrollment lets one company manage that device and assign it to device groups. Users can still sign in to other companies. Enrollment keeps active sessions in place.
+
+To enroll an existing installation, go to **Devices > User Devices**. Open the device's three-dot menu and select **Enroll device**. Check the device and company, optionally select device groups, then confirm. You do not need a setup token, a reinstall or a new sign-in.
+
+Enrollment preserves the device's existing approval status, including when you assign device groups. A pending or rejected device still needs separate approval.
+
+Only one company can manage a device at a time, including while approval is pending. In the managing company, open the device details and use the three-dot menu beside **Managed by** to **Edit groups** or **Release device**. Releasing the device removes its device group memberships in that company. Another company where the device is listed can then enroll it.
+
 ### Desktop Client installation
 
 Open the page [Jimber SASE downloads](https://sase.jimber.io/downloads) and download the client that matches your operating system:

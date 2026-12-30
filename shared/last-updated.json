@@ -1,4 +1,5 @@
 {
+  "devices/userdevices/userdevices.md": "2026-12-30",
   "advanced/networkcontrollerssetup/high-availability.md": "2026-12-23",
   "company/notificat/notifications.md": "2026-12-23",
   "advanced/hypervisorinstallation/hypervisorinstallation.md": "2026-12-23",
@@ -33,7 +34,6 @@
   "company/users/users.md": "2026-11-25",
   "monitoring/insights.md": "2026-11-25",
   "advanced/activedirectory/activedirectory.md": "2026-11-24",
-  "devices/userdevices/userdevices.md": "2026-11-24",
   "rules/effective_access/effective_access.md": "2026-11-24",
   "rules/portforwarding/portforwarding.md": "2026-11-23",
   "ZTO.md": "2026-11-16",
